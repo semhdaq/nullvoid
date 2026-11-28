@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:44:41.664Z",
+  "generated_at": "2026-11-28T14:37:44.972Z",
   "generated_at_tr": "28 Kas 2026",
   "categories": {
     "ai": [
@@ -115,44 +115,44 @@
       {
         "date": "27 Kas",
         "source": "Product Hunt",
+        "title": "OpenCrawl",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/opencrawl"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
+        "title": "Stacktrace",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/stacktrace"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
+        "title": "RankTheSearch",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/rankthesearch"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
+        "title": "Wender Desktop",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/wender"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
+        "title": "NOVA",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/nova-26"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
         "title": "Woomool",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/woomool"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Product Hunt",
-        "title": "RightFont 2026",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/rightfont"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Product Hunt",
-        "title": "Ploid",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ploid"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Product Hunt",
-        "title": "Form Action Store",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/form-action-store"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Product Hunt",
-        "title": "Onset",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/onset"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Product Hunt",
-        "title": "Contral",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/contral"
       }
     ]
   }
