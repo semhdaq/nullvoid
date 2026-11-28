@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-11-28T14:37:44.972Z",
+  "generated_at": "2026-11-28T23:01:08.291Z",
   "generated_at_tr": "28 Kas 2026",
   "categories": {
     "ai": [
+      {
+        "date": "28 Kas",
+        "source": "Simon Willison",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "desc": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to c",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      },
       {
         "date": "27 Kas",
         "source": "The Verge",
@@ -44,13 +51,6 @@
         "title": "Quoting Jack Despain Zhou",
         "desc": "<blockquote cite=\"https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude\"><p>Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I s",
         "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
-      },
-      {
-        "date": "26 Kas",
-        "source": "MIT Tech Review",
-        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost hi",
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/"
       }
     ],
     "kod": [
@@ -106,6 +106,13 @@
     ],
     "arac": [
       {
+        "date": "28 Kas",
+        "source": "The Verge",
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "desc": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      },
+      {
         "date": "27 Kas",
         "source": "Simon Willison",
         "title": "datasette-charts 0.4a0",
@@ -146,13 +153,6 @@
         "title": "NOVA",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/nova-26"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "Woomool",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/woomool"
       }
     ]
   }
