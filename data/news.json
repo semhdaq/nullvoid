@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:10:01.169Z",
+  "generated_at": "2026-11-29T14:38:38.995Z",
   "generated_at_tr": "29 Kas 2026",
   "categories": {
     "ai": [
@@ -9,6 +9,13 @@
         "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
         "desc": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to c",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      },
+      {
+        "date": "27 Kas",
+        "source": "Product Hunt",
+        "title": "Munito AI",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/munito-ai"
       },
       {
         "date": "27 Kas",
@@ -37,13 +44,6 @@
         "title": "Sandboxes, secure inference, and keeping agents from going rogue",
         "desc": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
         "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "Depost AI",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/depost-ai"
       },
       {
         "date": "26 Kas",
@@ -106,11 +106,39 @@
     ],
     "arac": [
       {
+        "date": "29 Kas",
+        "source": "Product Hunt",
+        "title": "Scholar Search by Context.dev",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/context-dev"
+      },
+      {
+        "date": "28 Kas",
+        "source": "Product Hunt",
+        "title": "Yalqen Browser",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/yalqen-browser"
+      },
+      {
+        "date": "28 Kas",
+        "source": "Product Hunt",
+        "title": "Skillland",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/skillland"
+      },
+      {
         "date": "28 Kas",
         "source": "The Verge",
         "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
         "desc": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
         "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      },
+      {
+        "date": "28 Kas",
+        "source": "Product Hunt",
+        "title": "Pulldog",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/pulldog"
       },
       {
         "date": "27 Kas",
@@ -125,34 +153,6 @@
         "title": "OpenCrawl",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/opencrawl"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "Stacktrace",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/stacktrace"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "RankTheSearch",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/rankthesearch"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "Wender Desktop",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/wender"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Product Hunt",
-        "title": "NOVA",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/nova-26"
       }
     ]
   }
