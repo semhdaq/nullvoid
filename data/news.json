@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T23:01:08.291Z",
-  "generated_at_tr": "28 Kas 2026",
+  "generated_at": "2026-11-29T04:10:01.169Z",
+  "generated_at_tr": "29 Kas 2026",
   "categories": {
     "ai": [
       {
@@ -55,6 +55,13 @@
     ],
     "kod": [
       {
+        "date": "28 Kas",
+        "source": "Simon Willison",
+        "title": "datasette-charts-pie 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p>\n        <p>I don't like pie charts or donut charts, so I left them out of <a ",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+      },
+      {
         "date": "27 Kas",
         "source": "MIT Tech Review",
         "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
@@ -95,13 +102,6 @@
         "title": "Idempotency when you don't control the other end",
         "desc": "",
         "url": "https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/"
-      },
-      {
-        "date": "24 Kas",
-        "source": "Stack Overflow Blog",
-        "title": "Prompt Injection Fixes Need Regression Tests",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/"
       }
     ],
     "arac": [
