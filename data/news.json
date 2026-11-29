@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-11-29T14:38:38.995Z",
+  "generated_at": "2026-11-29T23:24:38.383Z",
   "generated_at_tr": "29 Kas 2026",
   "categories": {
     "ai": [
+      {
+        "date": "29 Kas",
+        "source": "The Verge",
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+      },
       {
         "date": "28 Kas",
         "source": "Simon Willison",
@@ -44,22 +51,29 @@
         "title": "Sandboxes, secure inference, and keeping agents from going rogue",
         "desc": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
         "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/"
-      },
-      {
-        "date": "26 Kas",
-        "source": "Simon Willison",
-        "title": "Quoting Jack Despain Zhou",
-        "desc": "<blockquote cite=\"https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude\"><p>Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I s",
-        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
       }
     ],
     "kod": [
+      {
+        "date": "29 Kas",
+        "source": "Simon Willison",
+        "title": "sqlite-utils 4.2.2",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p>\n        <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqli",
+        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+      },
       {
         "date": "28 Kas",
         "source": "Simon Willison",
         "title": "datasette-charts-pie 0.1a0",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p>\n        <p>I don't like pie charts or donut charts, so I left them out of <a ",
         "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+      },
+      {
+        "date": "28 Kas",
+        "source": "Simon Willison",
+        "title": "datasette-charts 0.5a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p>\n        <p>After some extensive prototyping, I added three new chart types to Dataset",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
       },
       {
         "date": "27 Kas",
@@ -88,20 +102,6 @@
         "title": "datasette-charts 0.3a0",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.3a0\">datasette-charts 0.3a0</a></p>\n        <p>I added chart annotations to <a href=\"https://github.com/datasette/dataset",
         "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/"
-      },
-      {
-        "date": "25 Kas",
-        "source": "The Verge",
-        "title": "Has vibe coding made open source the new normal for synths?",
-        "desc": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have rem",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware"
-      },
-      {
-        "date": "24 Kas",
-        "source": "Stack Overflow Blog",
-        "title": "Idempotency when you don't control the other end",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/"
       }
     ],
     "arac": [
