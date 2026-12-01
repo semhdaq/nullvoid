@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-11-30T17:33:30.708Z",
-  "generated_at_tr": "30 Kas 2026",
+  "generated_at": "2026-12-01T07:58:28.579Z",
+  "generated_at_tr": "1 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "30 Kas",
+        "source": "The Verge",
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a gr",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+      },
+      {
+        "date": "30 Kas",
+        "source": "The Verge",
+        "title": "The College Board says SAT test taker data was breached with help from AI",
+        "desc": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      },
+      {
+        "date": "30 Kas",
+        "source": "The Verge",
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "desc": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole con",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+      },
+      {
+        "date": "30 Kas",
+        "source": "MIT Tech Review",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math",
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+      },
       {
         "date": "30 Kas",
         "source": "GitHub Blog",
@@ -23,37 +51,16 @@
         "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
         "desc": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date i",
         "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-      },
-      {
-        "date": "30 Kas",
-        "source": "The Verge",
-        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-        "desc": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legi",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-      },
-      {
-        "date": "30 Kas",
-        "source": "The Verge",
-        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-        "desc": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. \nN",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
-      },
-      {
-        "date": "30 Kas",
-        "source": "MIT Tech Review",
-        "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, ",
-        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
-      },
-      {
-        "date": "30 Kas",
-        "source": "MIT Tech Review",
-        "title": "Greater Zurich: A frontier lab for physical AI",
-        "desc": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense",
-        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
       }
     ],
     "kod": [
+      {
+        "date": "1 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "How can you trust your code when you didn’t write it?",
+        "desc": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bu",
+        "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/"
+      },
       {
         "date": "30 Kas",
         "source": "GitHub Blog",
@@ -95,16 +102,16 @@
         "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
         "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re",
         "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
-      },
-      {
-        "date": "27 Kas",
-        "source": "Simon Willison",
-        "title": "datasette-mcp 0.4",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-mcp/releases/tag/0.4\">datasette-mcp 0.4</a></p>\n        <p>Fixed for compatibility with <a href=\"https://docs.datasette.io/en/latest/changelog.",
-        "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
       }
     ],
     "arac": [
+      {
+        "date": "30 Kas",
+        "source": "Simon Willison",
+        "title": "Week Progress",
+        "desc": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p>\n        <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Clau",
+        "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+      },
       {
         "date": "30 Kas",
         "source": "The Verge",
@@ -146,13 +153,6 @@
         "title": "August Cyber",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/august-cyber"
-      },
-      {
-        "date": "29 Kas",
-        "source": "Product Hunt",
-        "title": "nullfar",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/nullfar"
       }
     ]
   }
