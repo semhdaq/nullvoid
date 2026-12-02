@@ -1,59 +1,87 @@
 {
-  "generated_at": "2026-12-01T07:58:28.579Z",
-  "generated_at_tr": "1 Ara 2026",
+  "generated_at": "2026-12-02T09:35:25.550Z",
+  "generated_at_tr": "2 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "30 Kas",
+        "date": "2 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+        "desc": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\" mindset, why PR cou",
+        "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/"
+      },
+      {
+        "date": "1 Ara",
         "source": "The Verge",
-        "title": "Anthropic says its AI hasn’t broken current encryption standards",
-        "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a gr",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        "title": "Google will allow you to opt out of AI training without losing your search history",
+        "desc": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from ear",
+        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
       },
       {
-        "date": "30 Kas",
+        "date": "1 Ara",
+        "source": "Product Hunt",
+        "title": "AssemblyAI now on SageMaker",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/assemblyai"
+      },
+      {
+        "date": "1 Ara",
         "source": "The Verge",
-        "title": "The College Board says SAT test taker data was breached with help from AI",
-        "desc": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "desc": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
       },
       {
-        "date": "30 Kas",
+        "date": "1 Ara",
         "source": "The Verge",
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "desc": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole con",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "desc": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and",
+        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
       },
       {
-        "date": "30 Kas",
-        "source": "MIT Tech Review",
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-      },
-      {
-        "date": "30 Kas",
-        "source": "GitHub Blog",
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "desc": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
-      },
-      {
-        "date": "30 Kas",
-        "source": "MIT Tech Review",
-        "title": "Here’s what you need to know about AI’s potential threat to encryption",
-        "desc": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to ",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-      },
-      {
-        "date": "30 Kas",
+        "date": "1 Ara",
         "source": "The Verge",
-        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-        "desc": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date i",
-        "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        "title": "Muse Charm launches this week, and it’s going on sale today",
+        "desc": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg.\nThe Muse Charm is a tiny ",
+        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+      },
+      {
+        "date": "1 Ara",
+        "source": "The Verge",
+        "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "desc": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmak",
+        "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
       }
     ],
     "kod": [
+      {
+        "date": "1 Ara",
+        "source": "Simon Willison",
+        "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features th",
+        "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+      },
+      {
+        "date": "1 Ara",
+        "source": "Simon Willison",
+        "title": "ty 1.0",
+        "desc": "<p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong></p>\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p>\n<blockquote>\n<p><a href=\"https://github.co",
+        "url": "https://simonwillison.net/2026/Dec/1/ty/"
+      },
+      {
+        "date": "1 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Josh Dunsterville",
+        "desc": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously Space",
+        "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+      },
+      {
+        "date": "1 Ara",
+        "source": "Product Hunt",
+        "title": "CodeSearch",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/codesearch-2"
+      },
       {
         "date": "1 Ara",
         "source": "Stack Overflow Blog",
@@ -66,93 +94,65 @@
         "source": "GitHub Blog",
         "title": "Private vulnerability reporting is reshaping open source security on GitHub",
         "desc": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
-        "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
       },
       {
         "date": "29 Kas",
         "source": "Simon Willison",
-        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "desc": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p>\nI made my second appearance on Lenny R",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+        "desc": "<p>I made <a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">my second appearance</a> on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"http",
         "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-      },
-      {
-        "date": "29 Kas",
-        "source": "Simon Willison",
-        "title": "sqlite-utils 4.2.2",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p>\n        <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqli",
-        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
-      },
-      {
-        "date": "28 Kas",
-        "source": "Simon Willison",
-        "title": "datasette-charts-pie 0.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p>\n        <p>I don't like pie charts or donut charts, so I left them out of <a ",
-        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
-      },
-      {
-        "date": "28 Kas",
-        "source": "Simon Willison",
-        "title": "datasette-charts 0.5a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p>\n        <p>After some extensive prototyping, I added three new chart types to Dataset",
-        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
-      },
-      {
-        "date": "27 Kas",
-        "source": "MIT Tech Review",
-        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re",
-        "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
       }
     ],
     "arac": [
       {
-        "date": "30 Kas",
+        "date": "2 Ara",
+        "source": "Product Hunt",
+        "title": "Wafflenote",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/wafflenote"
+      },
+      {
+        "date": "2 Ara",
+        "source": "Product Hunt",
+        "title": "Willow for Android",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/willow-voice"
+      },
+      {
+        "date": "2 Ara",
+        "source": "Product Hunt",
+        "title": "Amazon Ergo",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/amazon-ergo"
+      },
+      {
+        "date": "2 Ara",
+        "source": "Product Hunt",
+        "title": "Friday",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/friday-work"
+      },
+      {
+        "date": "2 Ara",
+        "source": "Product Hunt",
+        "title": "Snuggly",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/snuggly"
+      },
+      {
+        "date": "1 Ara",
         "source": "Simon Willison",
-        "title": "Week Progress",
-        "desc": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p>\n        <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Clau",
-        "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+        "title": "datasette 1.0a46",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a46\">datasette 1.0a46</a></p>\n        <p>The big new feature in this alpha is large CSV imports, which I demonstrate in <a href=\"h",
+        "url": "https://simonwillison.net/2026/Dec/1/datasette-2/"
       },
       {
-        "date": "30 Kas",
-        "source": "The Verge",
-        "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-        "desc": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools anno",
-        "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
-      },
-      {
-        "date": "30 Kas",
+        "date": "1 Ara",
         "source": "Product Hunt",
-        "title": "6:30",
+        "title": "Atelier Social MCP",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/6-30"
-      },
-      {
-        "date": "30 Kas",
-        "source": "Product Hunt",
-        "title": "Afterbuzz",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/afterbuzz"
-      },
-      {
-        "date": "29 Kas",
-        "source": "Product Hunt",
-        "title": "HeyDot",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/heydot"
-      },
-      {
-        "date": "29 Kas",
-        "source": "Product Hunt",
-        "title": "Dekho UI Models",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/dekho-ui-models"
-      },
-      {
-        "date": "29 Kas",
-        "source": "Product Hunt",
-        "title": "August Cyber",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/august-cyber"
+        "url": "https://www.producthunt.com/products/atelier-social-mcp"
       }
     ]
   }
