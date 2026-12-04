@@ -1,59 +1,66 @@
 {
-  "generated_at": "2026-12-04T09:19:45.554Z",
+  "generated_at": "2026-12-04T19:57:45.546Z",
   "generated_at_tr": "4 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "4 Ara",
+        "source": "The Verge",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "desc": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+      },
+      {
+        "date": "4 Ara",
+        "source": "The Verge",
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      },
+      {
+        "date": "4 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+      },
+      {
+        "date": "4 Ara",
+        "source": "The Verge",
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "desc": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about ",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      },
+      {
+        "date": "4 Ara",
+        "source": "MIT Tech Review",
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+      },
+      {
+        "date": "4 Ara",
+        "source": "MIT Tech Review",
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "desc": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for ",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+      },
       {
         "date": "4 Ara",
         "source": "Stack Overflow Blog",
         "title": "Escaping the \"large language molasses\" of the agentic web",
         "desc": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than ",
         "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"
-      },
-      {
-        "date": "3 Ara",
-        "source": "The Verge",
-        "title": "Silicon Valley, is this your king?",
-        "desc": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do withou",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Making an AI agent cite a source for every claim",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/"
-      },
-      {
-        "date": "3 Ara",
-        "source": "The Verge",
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "desc": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-      },
-      {
-        "date": "3 Ara",
-        "source": "The Verge",
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "desc": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.\nThe complaint ma",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
-      },
-      {
-        "date": "3 Ara",
-        "source": "The Verge",
-        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-        "desc": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i",
-        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-      },
-      {
-        "date": "3 Ara",
-        "source": "The Verge",
-        "title": "My AI shopping agent failed me on Black Friday",
-        "desc": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s",
-        "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
       }
     ],
     "kod": [
+      {
+        "date": "4 Ara",
+        "source": "Simon Willison",
+        "title": "November sponsors-only newsletter",
+        "desc": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-p",
+        "url": "https://simonwillison.net/2026/Dec/4/november/"
+      },
       {
         "date": "3 Ara",
         "source": "Simon Willison",
@@ -95,16 +102,16 @@
         "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
         "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features th",
         "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
-      },
-      {
-        "date": "1 Ara",
-        "source": "Simon Willison",
-        "title": "ty 1.0",
-        "desc": "<p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong></p>\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p>\n<blockquote>\n<p><a href=\"https://github.co",
-        "url": "https://simonwillison.net/2026/Dec/1/ty/"
       }
     ],
     "arac": [
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Propello",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/propello-2"
+      },
       {
         "date": "4 Ara",
         "source": "Product Hunt",
@@ -146,13 +153,6 @@
         "title": "Duospot",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/duospot"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Product Hunt",
-        "title": "Deeta",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/deeta"
       }
     ]
   }
