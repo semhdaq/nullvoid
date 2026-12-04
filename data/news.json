@@ -1,59 +1,73 @@
 {
-  "generated_at": "2026-12-03T13:57:59.190Z",
-  "generated_at_tr": "3 Ara 2026",
+  "generated_at": "2026-12-04T09:19:45.554Z",
+  "generated_at_tr": "4 Ara 2026",
   "categories": {
     "ai": [
       {
+        "date": "4 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Escaping the \"large language molasses\" of the agentic web",
+        "desc": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than ",
+        "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"
+      },
+      {
         "date": "3 Ara",
         "source": "The Verge",
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "desc": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threat",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        "title": "Silicon Valley, is this your king?",
+        "desc": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do withou",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
       },
       {
-        "date": "2 Ara",
-        "source": "Product Hunt",
-        "title": "Waku Agent",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/waku-one"
+        "date": "3 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Making an AI agent cite a source for every claim",
+        "desc": "",
+        "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/"
       },
       {
-        "date": "2 Ara",
-        "source": "Product Hunt",
-        "title": "Chui: AI Meeting Notes",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
-      },
-      {
-        "date": "2 Ara",
+        "date": "3 Ara",
         "source": "The Verge",
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "desc": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "desc": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
       },
       {
-        "date": "2 Ara",
-        "source": "GitHub Blog",
-        "title": "How do you build securely when AI is writing more of the code?",
-        "desc": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of th",
-        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
-      },
-      {
-        "date": "2 Ara",
-        "source": "MIT Tech Review",
-        "title": "How renewables can work together for cheaper power",
-        "desc": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn",
-        "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
-      },
-      {
-        "date": "2 Ara",
+        "date": "3 Ara",
         "source": "The Verge",
-        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-        "desc": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta\t\n\nMeta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been ",
-        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "desc": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.\nThe complaint ma",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      },
+      {
+        "date": "3 Ara",
+        "source": "The Verge",
+        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+        "desc": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i",
+        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+      },
+      {
+        "date": "3 Ara",
+        "source": "The Verge",
+        "title": "My AI shopping agent failed me on Black Friday",
+        "desc": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s",
+        "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
       }
     ],
     "kod": [
+      {
+        "date": "3 Ara",
+        "source": "Simon Willison",
+        "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and upda",
+        "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+      },
+      {
+        "date": "3 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-graphql 3.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API end",
+        "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+      },
       {
         "date": "3 Ara",
         "source": "MIT Tech Review",
@@ -76,13 +90,6 @@
         "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
       },
       {
-        "date": "2 Ara",
-        "source": "The Verge",
-        "title": "Will Congress hunt Jensen Huang for sport?",
-        "desc": "I guess he’s retired the leather. | Photo: AFP via Getty Images\t\n\nIt strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
-      },
-      {
         "date": "1 Ara",
         "source": "Simon Willison",
         "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -95,64 +102,57 @@
         "title": "ty 1.0",
         "desc": "<p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong></p>\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p>\n<blockquote>\n<p><a href=\"https://github.co",
         "url": "https://simonwillison.net/2026/Dec/1/ty/"
-      },
-      {
-        "date": "1 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Josh Dunsterville",
-        "desc": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously Space",
-        "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
       }
     ],
     "arac": [
       {
-        "date": "3 Ara",
+        "date": "4 Ara",
         "source": "Product Hunt",
-        "title": "CLIPZO",
+        "title": "Doodle 1.0 for Windows",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/clipzo"
+        "url": "https://www.producthunt.com/products/doodle-5"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Experiential Observability",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/experiential-labs"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Loupe",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/loupe-7"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "MiniMax M4",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/minimax"
       },
       {
         "date": "3 Ara",
         "source": "Product Hunt",
-        "title": "Lexi's World",
+        "title": "1send",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/lexi-s-world"
+        "url": "https://www.producthunt.com/products/1send"
       },
       {
         "date": "3 Ara",
         "source": "Product Hunt",
-        "title": "Muse Charm",
+        "title": "Duospot",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/meta"
+        "url": "https://www.producthunt.com/products/duospot"
       },
       {
         "date": "3 Ara",
         "source": "Product Hunt",
-        "title": "Aera",
+        "title": "Deeta",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/aera-browser"
-      },
-      {
-        "date": "2 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Charts: Datasette Advent Day 2",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, ",
-        "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
-      },
-      {
-        "date": "2 Ara",
-        "source": "Product Hunt",
-        "title": "ArcDemo",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/arcdemo"
-      },
-      {
-        "date": "2 Ara",
-        "source": "Product Hunt",
-        "title": "Reverbot",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/reverbot"
+        "url": "https://www.producthunt.com/products/deeta"
       }
     ]
   }
