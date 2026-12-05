@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-05T14:47:29.267Z",
+  "generated_at": "2026-12-05T23:31:08.562Z",
   "generated_at_tr": "5 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "5 Ara",
+        "source": "The Verge",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "desc": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      },
+      {
+        "date": "5 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Joint statement from OpenAI and Anthropic",
+        "desc": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of t",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      },
+      {
+        "date": "5 Ara",
+        "source": "The Verge",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      },
       {
         "date": "4 Ara",
         "source": "The Verge",
@@ -30,30 +51,16 @@
         "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
         "desc": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about ",
         "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-      },
-      {
-        "date": "4 Ara",
-        "source": "MIT Tech Review",
-        "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-      },
-      {
-        "date": "4 Ara",
-        "source": "MIT Tech Review",
-        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "desc": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for ",
-        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Escaping the \"large language molasses\" of the agentic web",
-        "desc": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than ",
-        "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"
       }
     ],
     "kod": [
+      {
+        "date": "5 Ara",
+        "source": "The Verge",
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "desc": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+      },
       {
         "date": "5 Ara",
         "source": "Simon Willison",
@@ -72,7 +79,7 @@
         "date": "4 Ara",
         "source": "Simon Willison",
         "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.data",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at <a href=\"https://lite.datasette.io/\">lite.dataset",
         "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
       },
       {
@@ -95,13 +102,6 @@
         "title": "datasette-graphql 3.1a0",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API end",
         "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
-      },
-      {
-        "date": "3 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: A renewables power couple and encryption alarm bells",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership ",
-        "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
       }
     ],
     "arac": [
