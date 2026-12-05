@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:52:52.562Z",
+  "generated_at": "2026-12-05T14:47:29.267Z",
   "generated_at_tr": "5 Ara 2026",
   "categories": {
     "ai": [
@@ -55,6 +55,13 @@
     ],
     "kod": [
       {
+        "date": "5 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Lawrence Lessig",
+        "desc": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparatio",
+        "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+      },
+      {
         "date": "4 Ara",
         "source": "Simon Willison",
         "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -95,22 +102,43 @@
         "title": "The Download: A renewables power couple and encryption alarm bells",
         "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership ",
         "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Matthew Prince",
-        "desc": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details ",
-        "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
       }
     ],
     "arac": [
       {
         "date": "4 Ara",
         "source": "Product Hunt",
-        "title": "Propello",
+        "title": "Naksa",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/propello-2"
+        "url": "https://www.producthunt.com/products/naksa"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Quantum Guard for Mac",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/quantum-guard-for-mac"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Lineage",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/lineage-4"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "AsoX",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/asox"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Product Hunt",
+        "title": "Personae",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/personae-4"
       },
       {
         "date": "4 Ara",
@@ -122,37 +150,9 @@
       {
         "date": "4 Ara",
         "source": "Product Hunt",
-        "title": "Experiential Observability",
+        "title": "Molmo 3",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/experiential-labs"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Product Hunt",
-        "title": "Loupe",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/loupe-7"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Product Hunt",
-        "title": "MiniMax M4",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/minimax"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Product Hunt",
-        "title": "1send",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/1send"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Product Hunt",
-        "title": "Duospot",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/duospot"
+        "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
       }
     ]
   }
