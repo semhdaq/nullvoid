@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T19:57:45.546Z",
-  "generated_at_tr": "4 Ara 2026",
+  "generated_at": "2026-12-05T04:52:52.562Z",
+  "generated_at_tr": "5 Ara 2026",
   "categories": {
     "ai": [
       {
@@ -57,6 +57,20 @@
       {
         "date": "4 Ara",
         "source": "Simon Willison",
+        "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+        "desc": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Pyth",
+        "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.data",
+        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+      },
+      {
+        "date": "4 Ara",
+        "source": "Simon Willison",
         "title": "November sponsors-only newsletter",
         "desc": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-p",
         "url": "https://simonwillison.net/2026/Dec/4/november/"
@@ -88,20 +102,6 @@
         "title": "Quoting Matthew Prince",
         "desc": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details ",
         "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
-      },
-      {
-        "date": "2 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly d",
-        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-      },
-      {
-        "date": "1 Ara",
-        "source": "Simon Willison",
-        "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features th",
-        "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
       }
     ],
     "arac": [
