@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-05T23:31:08.562Z",
-  "generated_at_tr": "5 Ara 2026",
+  "generated_at": "2026-12-06T04:29:34.514Z",
+  "generated_at_tr": "6 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "5 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>\nA video introduction to <a href=\"https://agent.dat",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      },
+      {
+        "date": "5 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-llm 0.2a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> depend",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+      },
       {
         "date": "5 Ara",
         "source": "The Verge",
@@ -37,20 +51,6 @@
         "title": "DoorDash systems were hacked using ‘automated AI tools’",
         "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
         "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-      },
-      {
-        "date": "4 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
-        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-      },
-      {
-        "date": "4 Ara",
-        "source": "The Verge",
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "desc": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about ",
-        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
       }
     ],
     "kod": [
