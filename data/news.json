@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:29:34.514Z",
+  "generated_at": "2026-12-06T14:46:27.287Z",
   "generated_at_tr": "6 Ara 2026",
   "categories": {
     "ai": [
@@ -106,6 +106,13 @@
     ],
     "arac": [
       {
+        "date": "5 Ara",
+        "source": "Product Hunt",
+        "title": "Spyfolio",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/spyfolio"
+      },
+      {
         "date": "4 Ara",
         "source": "Product Hunt",
         "title": "Naksa",
@@ -136,23 +143,16 @@
       {
         "date": "4 Ara",
         "source": "Product Hunt",
-        "title": "Personae",
+        "title": "Rex by Superlogical",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/personae-4"
+        "url": "https://www.producthunt.com/products/superlogical"
       },
       {
         "date": "4 Ara",
         "source": "Product Hunt",
-        "title": "Doodle 1.0 for Windows",
+        "title": "PandaProbe",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/doodle-5"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Product Hunt",
-        "title": "Molmo 3",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+        "url": "https://www.producthunt.com/products/pandaprobe"
       }
     ]
   }
