@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-07T04:50:54.342Z",
+  "generated_at": "2026-12-07T17:41:11.885Z",
   "generated_at_tr": "7 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "7 Ara",
+        "source": "GitHub Blog",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot ",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      {
+        "date": "7 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
+        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+      },
+      {
+        "date": "7 Ara",
+        "source": "The Verge",
+        "title": "Welcome to the age of AI paranoia",
+        "desc": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+      },
+      {
+        "date": "7 Ara",
+        "source": "MIT Tech Review",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      },
+      {
+        "date": "7 Ara",
+        "source": "Simon Willison",
+        "title": "LLM UI Smells & How to Avoid Them",
+        "desc": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p>\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X",
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      },
       {
         "date": "6 Ara",
         "source": "The Verge",
@@ -16,44 +51,16 @@
         "title": "YouTube is demonetizing AI music",
         "desc": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-      },
-      {
-        "date": "5 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p>\nA video introduction to <a href=\"https://agent.dat",
-        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-      },
-      {
-        "date": "5 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-llm 0.2a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> depend",
-        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-      },
-      {
-        "date": "5 Ara",
-        "source": "The Verge",
-        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-        "desc": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-      },
-      {
-        "date": "5 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Joint statement from OpenAI and Anthropic",
-        "desc": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of t",
-        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-      },
-      {
-        "date": "5 Ara",
-        "source": "The Verge",
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
-        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
       }
     ],
     "kod": [
+      {
+        "date": "7 Ara",
+        "source": "Product Hunt",
+        "title": "Centaur Video",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/centaur-video"
+      },
       {
         "date": "5 Ara",
         "source": "The Verge",
@@ -95,64 +102,57 @@
         "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
         "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and upda",
         "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
-      },
-      {
-        "date": "3 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-graphql 3.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API end",
-        "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
       }
     ],
     "arac": [
       {
-        "date": "6 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p>\nDatasette Apps are HTML+JavaScript appl",
-        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+        "date": "7 Ara",
+        "source": "Product Hunt",
+        "title": "Ante",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/ante-3"
       },
       {
-        "date": "5 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Spyfolio",
+        "title": "HippO",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/spyfolio"
+        "url": "https://www.producthunt.com/products/hippo-3"
       },
       {
-        "date": "4 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Naksa",
+        "title": "Hook Demo",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/naksa"
+        "url": "https://www.producthunt.com/products/hook-demo"
       },
       {
-        "date": "4 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Quantum Guard for Mac",
+        "title": "egomemo",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/quantum-guard-for-mac"
+        "url": "https://www.producthunt.com/products/egomemo"
       },
       {
-        "date": "4 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Lineage",
+        "title": "Dimble",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/lineage-4"
+        "url": "https://www.producthunt.com/products/dimble"
       },
       {
-        "date": "4 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "AsoX",
+        "title": "Verduni",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/asox"
+        "url": "https://www.producthunt.com/products/verduni"
       },
       {
-        "date": "4 Ara",
+        "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Rex by Superlogical",
+        "title": "Miga",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/superlogical"
+        "url": "https://www.producthunt.com/products/miga"
       }
     ]
   }
