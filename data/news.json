@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-08T05:49:57.993Z",
+  "generated_at": "2026-12-08T17:18:08.642Z",
   "generated_at_tr": "8 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "7 Ara",
-        "source": "Simon Willison",
-        "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>\nI've expanded the scope of my <",
-        "url": "https://simonwillison.net/2026/Dec/7/llm/"
-      },
-      {
-        "date": "7 Ara",
-        "source": "MIT Tech Review",
-        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
-        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-      },
-      {
-        "date": "7 Ara",
+        "date": "8 Ara",
         "source": "The Verge",
-        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-        "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "desc": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
       },
       {
-        "date": "7 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "AI won't replace project managers, but it is reshaping how work gets done",
-        "desc": "Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.",
-        "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/"
-      },
-      {
-        "date": "7 Ara",
-        "source": "GitHub Blog",
-        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot ",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-      },
-      {
-        "date": "7 Ara",
+        "date": "8 Ara",
         "source": "MIT Tech Review",
-        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
-        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "desc": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta",
+        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+      },
+      {
+        "date": "8 Ara",
+        "source": "MIT Tech Review",
+        "title": "Energy Systems for the Future",
+        "desc": "",
+        "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "The Verge’s 2026 in review",
+        "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str",
+        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+      },
+      {
+        "date": "8 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec",
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "New York Times sues SpaceX over Grok copyright infringement",
+        "desc": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images\t\n\nThe New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
       }
     ],
     "kod": [
@@ -64,9 +64,9 @@
       {
         "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Centaur Video",
+        "title": "Weave Code Max",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/centaur-video"
+        "url": "https://www.producthunt.com/products/weave"
       },
       {
         "date": "7 Ara",
@@ -106,6 +106,34 @@
     ],
     "arac": [
       {
+        "date": "8 Ara",
+        "source": "MIT Tech Review",
+        "title": "Why nostalgia and retro tech went mainstream this year",
+        "desc": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100",
+        "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "Product Hunt",
+        "title": "Signal",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/vouch-4"
+      },
+      {
+        "date": "7 Ara",
+        "source": "Product Hunt",
+        "title": "Loopback Inbox",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/loopback-inbox"
+      },
+      {
+        "date": "7 Ara",
+        "source": "Product Hunt",
+        "title": "Seekflo",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/seekflo"
+      },
+      {
         "date": "7 Ara",
         "source": "Simon Willison",
         "title": "A web app for running live transcription through Cohere Transcribe 2",
@@ -115,44 +143,16 @@
       {
         "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Ante",
+        "title": "Callhome by Casco",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ante-3"
+        "url": "https://www.producthunt.com/products/callhome-by-casco"
       },
       {
         "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "HippO",
+        "title": "Kitsune",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/hippo-3"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "Hook Demo",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/hook-demo"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "egomemo",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/egomemo"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "Dimble",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/dimble"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "Verduni",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/verduni"
+        "url": "https://www.producthunt.com/products/kitsune-2"
       }
     ]
   }
