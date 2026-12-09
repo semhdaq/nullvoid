@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-08T17:18:08.642Z",
-  "generated_at_tr": "8 Ara 2026",
+  "generated_at": "2026-12-09T02:57:53.238Z",
+  "generated_at_tr": "9 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "desc": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in",
+        "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      },
+      {
+        "date": "8 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Anthropic",
+        "desc": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved",
+        "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "desc": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift l",
+        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      },
+      {
+        "date": "8 Ara",
+        "source": "The Verge",
+        "title": "Canva’s new AI agent can design across its entire platform",
+        "desc": "Cora can reference templates from across Canva to generate a design. | Image: Canva\t\n\nCanva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to c",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+      },
       {
         "date": "8 Ara",
         "source": "The Verge",
@@ -16,44 +51,30 @@
         "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
         "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
         "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "The Verge",
-        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-        "desc": "The Ear Note’s headphones and case are equally important. | Image: Nothing\t\n\nThe AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta",
-        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-      },
-      {
-        "date": "8 Ara",
-        "source": "MIT Tech Review",
-        "title": "Energy Systems for the Future",
-        "desc": "",
-        "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "The Verge",
-        "title": "The Verge’s 2026 in review",
-        "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str",
-        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
-      },
-      {
-        "date": "8 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: The retro tech revival and AI’s communication problem",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec",
-        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "The Verge",
-        "title": "New York Times sues SpaceX over Grok copyright infringement",
-        "desc": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images\t\n\nThe New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
       }
     ],
     "kod": [
+      {
+        "date": "8 Ara",
+        "source": "Simon Willison",
+        "title": "The Datasette JSON API (Datasette Advent Day 8)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p>\nA video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Da",
+        "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "Simon Willison",
+        "title": "Earshot: speech to text that stays on your device",
+        "desc": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p>\nI <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcri",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+      },
+      {
+        "date": "8 Ara",
+        "source": "GitHub Blog",
+        "title": "Secure your repository in two minutes with gh secure",
+        "desc": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+      },
       {
         "date": "7 Ara",
         "source": "Stack Overflow Blog",
@@ -77,31 +98,10 @@
       },
       {
         "date": "5 Ara",
-        "source": "The Verge",
-        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-        "desc": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-      },
-      {
-        "date": "5 Ara",
         "source": "Simon Willison",
         "title": "Quoting Lawrence Lessig",
         "desc": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparatio",
         "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Simon Willison",
-        "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-        "desc": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Pyth",
-        "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
-      },
-      {
-        "date": "4 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at <a href=\"https://lite.datasette.io/\">lite.dataset",
-        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
       }
     ],
     "arac": [
@@ -115,9 +115,23 @@
       {
         "date": "8 Ara",
         "source": "Product Hunt",
+        "title": "Exaflop by Luminal",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/exaflop-by-luminal"
+      },
+      {
+        "date": "8 Ara",
+        "source": "Product Hunt",
         "title": "Signal",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/vouch-4"
+      },
+      {
+        "date": "8 Ara",
+        "source": "Product Hunt",
+        "title": "Reflex Workflows",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/reflex-5"
       },
       {
         "date": "7 Ara",
@@ -125,13 +139,6 @@
         "title": "Loopback Inbox",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/loopback-inbox"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "Seekflo",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/seekflo"
       },
       {
         "date": "7 Ara",
@@ -143,16 +150,9 @@
       {
         "date": "7 Ara",
         "source": "Product Hunt",
-        "title": "Callhome by Casco",
+        "title": "MagicOS by Magic Patterns",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/callhome-by-casco"
-      },
-      {
-        "date": "7 Ara",
-        "source": "Product Hunt",
-        "title": "Kitsune",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/kitsune-2"
+        "url": "https://www.producthunt.com/products/magicpatterns"
       }
     ]
   }
