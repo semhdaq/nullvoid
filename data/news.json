@@ -1,59 +1,94 @@
 {
-  "generated_at": "2026-12-09T19:30:47.975Z",
-  "generated_at_tr": "9 Ara 2026",
+  "generated_at": "2026-12-11T04:52:30.665Z",
+  "generated_at_tr": "11 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "9 Ara",
+        "date": "10 Ara",
         "source": "The Verge",
-        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-        "desc": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed",
-        "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "desc": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
       },
       {
-        "date": "9 Ara",
+        "date": "10 Ara",
         "source": "The Verge",
-        "title": "The transition to post-quantum cryptography is urgent but confusing",
-        "desc": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "desc": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
       },
       {
-        "date": "9 Ara",
-        "source": "MIT Tech Review",
-        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "desc": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-      },
-      {
-        "date": "9 Ara",
+        "date": "10 Ara",
         "source": "The Verge",
-        "title": "Google is rolling out its Gemini AI agent for work",
-        "desc": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will b",
-        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "desc": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accura",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
       },
       {
-        "date": "9 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: AI maps the world, and reverse game theory",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Nianti",
-        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+        "date": "10 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+        "desc": "Welcome back to No Dumb Questions, a column where our least technical writer asks technical experts the simple, basic tech questions people are afraid to ask. In this installment, Parth Sareen, a member of technical staf",
+        "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"
       },
       {
-        "date": "9 Ara",
+        "date": "10 Ara",
         "source": "The Verge",
-        "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-        "desc": "New York Governor Kathy Hochul. | AFP via Getty Images\t\n\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cu",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+        "title": "Cryptography for normies",
+        "desc": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.\nWith a seemingly never-ending slew of government announcemen",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
       },
       {
-        "date": "8 Ara",
+        "date": "10 Ara",
         "source": "The Verge",
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        "title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "desc": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of ",
+        "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+      },
+      {
+        "date": "10 Ara",
+        "source": "The Verge",
+        "title": "I wore Google’s trendy new AI glasses for a week",
+        "desc": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters.\t\n\nEarlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant,",
+        "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
       }
     ],
     "kod": [
+      {
+        "date": "10 Ara",
+        "source": "Simon Willison",
+        "title": "sqlite-utils 4.3",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p>\n        <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+      },
+      {
+        "date": "10 Ara",
+        "source": "GitHub Blog",
+        "title": "Update on the May 2026 GitHub security incident",
+        "desc": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+      },
+      {
+        "date": "10 Ara",
+        "source": "GitHub Blog",
+        "title": "GitHub availability report: November 2026",
+        "desc": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+      },
+      {
+        "date": "9 Ara",
+        "source": "Simon Willison",
+        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/d",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      },
+      {
+        "date": "9 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-llama-server 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0\">datasette-llama-server 0.1a0</a></p>\n        <p>The <a href=\"https://github.com/ggml-org/llama.cpp/blob/master",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+      },
       {
         "date": "9 Ara",
         "source": "GitHub Blog",
@@ -67,92 +102,57 @@
         "title": "12 years of the GitHub Security Bug Bounty program",
         "desc": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 1",
         "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
-      },
-      {
-        "date": "9 Ara",
-        "source": "Simon Willison",
-        "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-        "desc": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Prot",
-        "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Simon Willison",
-        "title": "The Datasette JSON API (Datasette Advent Day 8)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p>\nA video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Da",
-        "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Simon Willison",
-        "title": "Earshot: speech to text that stays on your device",
-        "desc": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p>\nI <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcri",
-        "url": "https://simonwillison.net/2026/Dec/8/earshot/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "GitHub Blog",
-        "title": "Secure your repository in two minutes with gh secure",
-        "desc": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
-        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Simon Willison",
-        "title": "datasette 0.65.7",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p>\n        <blockquote>\n<ul>\n<li>Fixed an exception caused by a POST to a non-write canned query. (<a h",
-        "url": "https://simonwillison.net/2026/Dec/8/datasette/"
       }
     ],
     "arac": [
       {
-        "date": "9 Ara",
+        "date": "10 Ara",
+        "source": "Simon Willison",
+        "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p>\nI added database migrations to <a hre",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+      },
+      {
+        "date": "10 Ara",
         "source": "MIT Tech Review",
-        "title": "Fraud prevention as a catalyst for growth",
-        "desc": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe",
-        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+        "title": "The EV transition is coming. What happens to gas stations?",
+        "desc": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
+        "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+      },
+      {
+        "date": "10 Ara",
+        "source": "Product Hunt",
+        "title": "TakTakBeam",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/taktakbeam"
+      },
+      {
+        "date": "10 Ara",
+        "source": "Product Hunt",
+        "title": "Programmable Tooltip for Mac",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac"
+      },
+      {
+        "date": "10 Ara",
+        "source": "Simon Willison",
+        "title": "PSF Fundraiser campaign for 2026",
+        "desc": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p>\nOur Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p>\n<p>Here's mine - I dec",
+        "url": "https://simonwillison.net/2026/Dec/10/donate/"
       },
       {
         "date": "9 Ara",
         "source": "Simon Willison",
-        "title": "datasette 1.0a48",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p>\n        <p>Another substantial feature release for the Datasette alpha series:</p>\n<ul>\n<li>A new ta",
-        "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+        "title": "datasette-llama-server-mac 1.1.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p>\n        <p>A cheeky little plugin that bundles the latest com",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
       },
       {
-        "date": "8 Ara",
+        "date": "9 Ara",
         "source": "Product Hunt",
-        "title": "Cora by Canva",
+        "title": "Dicta",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/canva"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Product Hunt",
-        "title": "ForeverLink",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/foreverlink"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Product Hunt",
-        "title": "Solid",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/solid-3"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Product Hunt",
-        "title": "E-ROE Website Check-up",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/e-roe-website-check-up"
-      },
-      {
-        "date": "8 Ara",
-        "source": "Product Hunt",
-        "title": "Termi",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/termi-3"
+        "url": "https://www.producthunt.com/products/dicta-2"
       }
     ]
   }
