@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-13T07:07:44.242Z",
-  "generated_at_tr": "13 Ara 2026",
+  "generated_at": "2026-12-14T02:44:28.504Z",
+  "generated_at_tr": "14 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "13 Ara",
+        "source": "Simon Willison",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "desc": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
       {
         "date": "12 Ara",
         "source": "The Verge",
@@ -25,6 +32,13 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
       },
       {
+        "date": "12 Ara",
+        "source": "Product Hunt",
+        "title": "Free AI Mastering",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/free-ai-mastering"
+      },
+      {
         "date": "11 Ara",
         "source": "Simon Willison",
         "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -37,23 +51,16 @@
         "title": "Google’s SynthID Detector is checking for C2PA metadata now",
         "desc": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Simon Willison",
-        "title": "GPT-6.3 Astra",
-        "desc": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p>\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p>\n<p>OpenAI's self-reported",
-        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Product Hunt",
-        "title": "GPT-6.3 Astra",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/openai"
       }
     ],
     "kod": [
+      {
+        "date": "13 Ara",
+        "source": "Simon Willison",
+        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p>\nEarlier this year I added the <code>shot-scraper vi",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      },
       {
         "date": "12 Ara",
         "source": "Simon Willison",
@@ -67,13 +74,6 @@
         "title": "Unpatched critical vulnerabilities in orjson",
         "desc": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p>\nTrail of Bits found critical vulnerabilities in the",
         "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Product Hunt",
-        "title": "Lumo Code",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/proton-2"
       },
       {
         "date": "10 Ara",
@@ -115,6 +115,27 @@
       {
         "date": "12 Ara",
         "source": "Product Hunt",
+        "title": "LittlePost",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/littlepost"
+      },
+      {
+        "date": "12 Ara",
+        "source": "Product Hunt",
+        "title": "CabinCRM",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/cabincrm"
+      },
+      {
+        "date": "12 Ara",
+        "source": "Product Hunt",
+        "title": "Kite",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/kite-14"
+      },
+      {
+        "date": "12 Ara",
+        "source": "Product Hunt",
         "title": "POKO",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/poko"
@@ -122,37 +143,16 @@
       {
         "date": "11 Ara",
         "source": "Product Hunt",
-        "title": "Roma",
+        "title": "DocsAlot Support Widget",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/roma-2"
+        "url": "https://www.producthunt.com/products/docsalot-2"
       },
       {
         "date": "11 Ara",
         "source": "Product Hunt",
-        "title": "SoloRiff",
+        "title": "Aucert",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/soloriff"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Product Hunt",
-        "title": "Pane",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/pane-3"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Product Hunt",
-        "title": "Superintendent",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/superintendent-app"
-      },
-      {
-        "date": "11 Ara",
-        "source": "Product Hunt",
-        "title": "Weaver",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/weaver-5"
+        "url": "https://www.producthunt.com/products/aucert"
       }
     ]
   }
