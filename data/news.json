@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-14T02:44:28.504Z",
+  "generated_at": "2026-12-14T23:40:14.953Z",
   "generated_at_tr": "14 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "13 Ara",
+        "date": "14 Ara",
         "source": "Simon Willison",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "desc": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        "title": "Quoting Sarah Drasner",
+        "desc": "<blockquote cite=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WA",
+        "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
       },
       {
-        "date": "12 Ara",
+        "date": "14 Ara",
         "source": "The Verge",
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "desc": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydiv",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
       },
       {
-        "date": "12 Ara",
+        "date": "14 Ara",
+        "source": "MIT Tech Review",
+        "title": "The AI clone economy",
+        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      },
+      {
+        "date": "14 Ara",
         "source": "The Verge",
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "desc": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this week, OpenAI revealed",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+        "desc": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO w",
+        "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
       },
       {
-        "date": "12 Ara",
+        "date": "14 Ara",
         "source": "The Verge",
-        "title": "AI fan films have none of their low-budget predecessors’ human charm",
-        "desc": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+        "title": "Gemini AI is getting a Muse-like agentic makeover",
+        "desc": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.\nGoogle is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impress",
+        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
       },
       {
-        "date": "12 Ara",
-        "source": "Product Hunt",
-        "title": "Free AI Mastering",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/free-ai-mastering"
+        "date": "14 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+        "desc": "With AI on offense, every org out there has to shore up their defense.",
+        "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/"
       },
       {
-        "date": "11 Ara",
-        "source": "Simon Willison",
-        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://github.com/simonw/da",
-        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-      },
-      {
-        "date": "11 Ara",
+        "date": "14 Ara",
         "source": "The Verge",
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "desc": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+        "desc": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a rep",
+        "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
       }
     ],
     "kod": [
@@ -91,68 +91,68 @@
       },
       {
         "date": "10 Ara",
+        "source": "Product Hunt",
+        "title": "Monid: Free Social API",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/monid"
+      },
+      {
+        "date": "10 Ara",
         "source": "GitHub Blog",
         "title": "GitHub availability report: November 2026",
         "desc": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
         "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
-      },
-      {
-        "date": "9 Ara",
-        "source": "Simon Willison",
-        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/d",
-        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
       }
     ],
     "arac": [
       {
-        "date": "12 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-auth-atproto 0.1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p>\n        <p>A new authentication plugin for Datasette, and the subject of <a h",
-        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+        "date": "14 Ara",
+        "source": "The Verge",
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "desc": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its ",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
       },
       {
-        "date": "12 Ara",
-        "source": "Product Hunt",
-        "title": "LittlePost",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/littlepost"
+        "date": "14 Ara",
+        "source": "The Verge",
+        "title": "Apple is delaying Siri Recap and Live Rewind",
+        "desc": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge\t\n\nApple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch ",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
       },
       {
-        "date": "12 Ara",
+        "date": "14 Ara",
         "source": "Product Hunt",
-        "title": "CabinCRM",
+        "title": "Enio",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/cabincrm"
+        "url": "https://www.producthunt.com/products/enio"
       },
       {
-        "date": "12 Ara",
+        "date": "13 Ara",
         "source": "Product Hunt",
-        "title": "Kite",
+        "title": "Workout Notes: Gym Tracker Log",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/kite-14"
+        "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log"
       },
       {
-        "date": "12 Ara",
+        "date": "13 Ara",
         "source": "Product Hunt",
-        "title": "POKO",
+        "title": "Searchlight",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/poko"
+        "url": "https://www.producthunt.com/products/searchlight-3"
       },
       {
-        "date": "11 Ara",
+        "date": "13 Ara",
         "source": "Product Hunt",
-        "title": "DocsAlot Support Widget",
+        "title": "Google Antigravity v2.39.0",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/docsalot-2"
+        "url": "https://www.producthunt.com/products/google-antigravity"
       },
       {
-        "date": "11 Ara",
+        "date": "13 Ara",
         "source": "Product Hunt",
-        "title": "Aucert",
+        "title": "PixVerse V7",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/aucert"
+        "url": "https://www.producthunt.com/products/pixverse"
       }
     ]
   }
