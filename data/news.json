@@ -1,59 +1,94 @@
 {
-  "generated_at": "2026-12-15T17:14:24.099Z",
-  "generated_at_tr": "15 Ara 2026",
+  "generated_at": "2026-12-16T08:11:55.148Z",
+  "generated_at_tr": "16 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "15 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-agent-sandbox 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p>\n        <p>An underlying abstraction that currently powers just <a href",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+      },
+      {
+        "date": "15 Ara",
+        "source": "The Verge",
+        "title": "Gemini’s computer use is now free on Mac",
+        "desc": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      },
+      {
+        "date": "15 Ara",
+        "source": "The Verge",
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "desc": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
+        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      },
+      {
+        "date": "15 Ara",
+        "source": "The Verge",
+        "title": "AI is getting smarter — and better at hiding what it’s up to",
+        "desc": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      },
+      {
+        "date": "15 Ara",
+        "source": "The Verge",
+        "title": "Muse AI now has a Windows app",
+        "desc": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official",
+        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      },
+      {
+        "date": "15 Ara",
+        "source": "The Verge",
+        "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+        "desc": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentati",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+      },
       {
         "date": "15 Ara",
         "source": "The Verge",
         "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
         "desc": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware pu",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-      },
-      {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-        "desc": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Al",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-      },
-      {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Public’s new trading platform is built around AI",
-        "desc": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface t",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-      },
-      {
-        "date": "15 Ara",
-        "source": "GitHub Blog",
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "desc": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agen",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: Teaching robots to move and the AI clone economy",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
-        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "In 2026, AI entertainment was still too sloppy for its own good",
-        "desc": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
-      },
-      {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-        "desc": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that ",
-        "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
       }
     ],
     "kod": [
+      {
+        "date": "15 Ara",
+        "source": "Simon Willison",
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p>\n<a href=\"https://fly.io/\">Fly.io</a> re",
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+      },
+      {
+        "date": "15 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-secrets 0.3a1",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p>\n        <p>This plugin allows you to manage secrets (API keys and suchlike) directl",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+      },
+      {
+        "date": "15 Ara",
+        "source": "Simon Willison",
+        "title": "Ask HN: How do I stop getting dumber",
+        "desc": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curio",
+        "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+      },
+      {
+        "date": "15 Ara",
+        "source": "Product Hunt",
+        "title": "Validere",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/validere"
+      },
+      {
+        "date": "15 Ara",
+        "source": "Product Hunt",
+        "title": "Geekflare Crawl API",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/geekflare-api"
+      },
       {
         "date": "15 Ara",
         "source": "Stack Overflow Blog",
@@ -67,92 +102,57 @@
         "title": "Sakana Code",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/sakana-fugu"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Simon Willison",
-        "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-14-extract-columns\">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p>\nToday's demo is a feature that I just la",
-        "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Simon Willison",
-        "title": "sqlite-utils 4.4",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.4\">sqlite-utils 4.4</a></p>\n        <blockquote>\n<p><code>table.transform()</code> and <code>table.extract()</code> now accept a",
-        "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Product Hunt",
-        "title": "Krisp Voice Isolation API",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/krisp"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Product Hunt",
-        "title": "RSCode",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/rscode"
-      },
-      {
-        "date": "13 Ara",
-        "source": "Simon Willison",
-        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p>\nEarlier this year I added the <code>shot-scraper vi",
-        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
       }
     ],
     "arac": [
       {
-        "date": "15 Ara",
+        "date": "16 Ara",
+        "source": "Simon Willison",
+        "title": "datasette 1.0a49",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p>\n        <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+      },
+      {
+        "date": "16 Ara",
         "source": "Product Hunt",
-        "title": "Nuv1",
+        "title": "Insta360 Toast",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/nuv1"
+        "url": "https://www.producthunt.com/products/insta-360"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "Willow Notetaker",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/willow-voice"
       },
       {
         "date": "15 Ara",
         "source": "Product Hunt",
-        "title": "Stoic Browser",
+        "title": "Crustdata",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/stoic-browser"
+        "url": "https://www.producthunt.com/products/crustdata-2"
       },
       {
-        "date": "14 Ara",
-        "source": "Product Hunt",
-        "title": "Rook-1",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/staysecure-2"
+        "date": "15 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-agent-sandbox-sprites 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p>\n        <p>A new plugin for <a href=\"https://agent.data",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
       },
       {
-        "date": "14 Ara",
+        "date": "15 Ara",
         "source": "Product Hunt",
-        "title": "HeatmapSEO",
+        "title": "Google Lyria 4",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/heatmapseo"
+        "url": "https://www.producthunt.com/products/google"
       },
       {
-        "date": "14 Ara",
+        "date": "15 Ara",
         "source": "Product Hunt",
-        "title": "Tabbit",
+        "title": "Cra",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/tabbit-3"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Product Hunt",
-        "title": "Cloudflare Clef 2",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/cloudflare"
-      },
-      {
-        "date": "14 Ara",
-        "source": "Product Hunt",
-        "title": "VILOG",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vilog"
+        "url": "https://www.producthunt.com/products/cra"
       }
     ]
   }
