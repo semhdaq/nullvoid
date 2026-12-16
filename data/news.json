@@ -1,59 +1,66 @@
 {
-  "generated_at": "2026-12-16T08:11:55.148Z",
+  "generated_at": "2026-12-16T20:29:06.083Z",
   "generated_at_tr": "16 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "15 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-agent-sandbox 0.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p>\n        <p>An underlying abstraction that currently powers just <a href",
-        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+        "date": "16 Ara",
+        "source": "The Verge",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
       },
       {
-        "date": "15 Ara",
+        "date": "16 Ara",
         "source": "The Verge",
-        "title": "Gemini’s computer use is now free on Mac",
-        "desc": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris ",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
       },
       {
-        "date": "15 Ara",
+        "date": "16 Ara",
         "source": "The Verge",
-        "title": "The New York Times reaches AI licensing deal with Google",
-        "desc": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
-        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
       },
       {
-        "date": "15 Ara",
+        "date": "16 Ara",
         "source": "The Verge",
-        "title": "AI is getting smarter — and better at hiding what it’s up to",
-        "desc": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
       },
       {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Muse AI now has a Windows app",
-        "desc": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official",
-        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+        "date": "16 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never b",
+        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
       },
       {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-        "desc": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentati",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+        "date": "16 Ara",
+        "source": "MIT Tech Review",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review p",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
       },
       {
-        "date": "15 Ara",
-        "source": "The Verge",
-        "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-        "desc": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware pu",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+        "date": "16 Ara",
+        "source": "MIT Tech Review",
+        "title": "Modernizing enterprise infrastructure for AI",
+        "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
       }
     ],
     "kod": [
+      {
+        "date": "16 Ara",
+        "source": "GitHub Blog",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "desc": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
       {
         "date": "15 Ara",
         "source": "Simon Willison",
@@ -95,16 +102,16 @@
         "title": "Data is a civil liberties issue",
         "desc": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and indiv",
         "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Sakana Code",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/sakana-fugu"
       }
     ],
     "arac": [
+      {
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "Clypy Teams",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/clypy"
+      },
       {
         "date": "16 Ara",
         "source": "Simon Willison",
@@ -122,16 +129,23 @@
       {
         "date": "16 Ara",
         "source": "Product Hunt",
+        "title": "Opendive",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/opendive-2"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "Nemotron 3.5 Decision",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/nvidia"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Product Hunt",
         "title": "Willow Notetaker",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/willow-voice"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Crustdata",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/crustdata-2"
       },
       {
         "date": "15 Ara",
@@ -139,20 +153,6 @@
         "title": "datasette-agent-sandbox-sprites 0.1a0",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p>\n        <p>A new plugin for <a href=\"https://agent.data",
         "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Google Lyria 4",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/google"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Cra",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/cra"
       }
     ]
   }
