@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:29:06.083Z",
-  "generated_at_tr": "16 Ara 2026",
+  "generated_at": "2026-12-17T03:40:06.971Z",
+  "generated_at_tr": "17 Ara 2026",
   "categories": {
     "ai": [
       {
@@ -56,10 +56,31 @@
     "kod": [
       {
         "date": "16 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette Enrichments (Datasette Advent Day 16)",
+        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p>\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for t",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Simon Willison",
+        "title": "xkcd 3338: Internet Friends",
+        "desc": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p>\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    <p><small></small>Via <a href=\"https://lobste.",
+        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+      },
+      {
+        "date": "16 Ara",
         "source": "GitHub Blog",
         "title": "How to use evals to make GitHub Copilot more effective",
         "desc": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
         "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Simon Willison",
+        "title": "California Brown Pelican",
+        "desc": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><im",
+        "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
       },
       {
         "date": "15 Ara",
@@ -81,27 +102,6 @@
         "title": "Ask HN: How do I stop getting dumber",
         "desc": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curio",
         "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Validere",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/validere"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Product Hunt",
-        "title": "Geekflare Crawl API",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/geekflare-api"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Data is a civil liberties issue",
-        "desc": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and indiv",
-        "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"
       }
     ],
     "arac": [
