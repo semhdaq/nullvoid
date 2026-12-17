@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-17T17:37:40.676Z",
+  "generated_at": "2026-12-17T21:33:55.974Z",
   "generated_at_tr": "17 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "17 Ara",
+        "source": "The Verge",
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "desc": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+      },
+      {
+        "date": "17 Ara",
+        "source": "MIT Tech Review",
+        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+        "desc": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally ",
+        "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+      },
+      {
+        "date": "17 Ara",
+        "source": "The Verge",
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "desc": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      },
       {
         "date": "17 Ara",
         "source": "The Verge",
@@ -30,30 +51,23 @@
         "title": "Why is the world so worried about China’s control of rare earths?",
         "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
         "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-      },
-      {
-        "date": "17 Ara",
-        "source": "MIT Tech Review",
-        "title": "These 10 charts show what changed in AI in 2026",
-        "desc": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom con",
-        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-      },
-      {
-        "date": "17 Ara",
-        "source": "Product Hunt",
-        "title": "Gemini Live 1 & Gemini Live Duplex 1",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/google"
-      },
-      {
-        "date": "16 Ara",
-        "source": "The Verge",
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
       }
     ],
     "kod": [
+      {
+        "date": "17 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href=\"https://datasette.",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+      },
+      {
+        "date": "17 Ara",
+        "source": "Simon Willison",
+        "title": "re2-pyodide v1.1.20261208",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p>\n        <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provid",
+        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      },
       {
         "date": "16 Ara",
         "source": "Simon Willison",
@@ -88,20 +102,6 @@
         "title": "SideChime",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/sidechime"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Simon Willison",
-        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p>\n<a href=\"https://fly.io/\">Fly.io</a> re",
-        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-secrets 0.3a1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p>\n        <p>This plugin allows you to manage secrets (API keys and suchlike) directl",
-        "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
       }
     ],
     "arac": [
@@ -134,6 +134,13 @@
         "url": "https://www.producthunt.com/products/google-maps-driving-simulator"
       },
       {
+        "date": "17 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-enrichments-re2 0.2a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p>\n        <p>Enrichment plugin for running regular expression transfo",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+      },
+      {
         "date": "16 Ara",
         "source": "Product Hunt",
         "title": "Caramel-2",
@@ -146,13 +153,6 @@
         "title": "InferCloud",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/infercloud"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Product Hunt",
-        "title": "Mailspring 2.0",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/mailspring"
       }
     ]
   }
