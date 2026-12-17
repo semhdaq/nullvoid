@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-17T03:40:06.971Z",
+  "generated_at": "2026-12-17T11:58:52.367Z",
   "generated_at_tr": "17 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "17 Ara",
+        "source": "MIT Tech Review",
+        "title": "Why is the world so worried about China’s control of rare earths?",
+        "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
+        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+      },
+      {
+        "date": "17 Ara",
+        "source": "MIT Tech Review",
+        "title": "These 10 charts show what changed in AI in 2026",
+        "desc": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom con",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      {
+        "date": "17 Ara",
+        "source": "Product Hunt",
+        "title": "Gemini Live 1 & Gemini Live Duplex 1",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/google"
+      },
       {
         "date": "16 Ara",
         "source": "The Verge",
@@ -30,27 +51,6 @@
         "title": "Photoshop and Lightroom will let you disable generative AI",
         "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in",
         "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-      },
-      {
-        "date": "16 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never b",
-        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
-      },
-      {
-        "date": "16 Ara",
-        "source": "MIT Tech Review",
-        "title": "Bots have taken over the internet. The data confirms it",
-        "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review p",
-        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-      },
-      {
-        "date": "16 Ara",
-        "source": "MIT Tech Review",
-        "title": "Modernizing enterprise infrastructure for AI",
-        "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
       }
     ],
     "kod": [
@@ -83,6 +83,13 @@
         "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
       },
       {
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "SideChime",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/sidechime"
+      },
+      {
         "date": "15 Ara",
         "source": "Simon Willison",
         "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -95,64 +102,57 @@
         "title": "datasette-secrets 0.3a1",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p>\n        <p>This plugin allows you to manage secrets (API keys and suchlike) directl",
         "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
-      },
-      {
-        "date": "15 Ara",
-        "source": "Simon Willison",
-        "title": "Ask HN: How do I stop getting dumber",
-        "desc": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curio",
-        "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
       }
     ],
     "arac": [
       {
-        "date": "16 Ara",
+        "date": "17 Ara",
         "source": "Product Hunt",
-        "title": "Clypy Teams",
+        "title": "Search Everything by Context.dev",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/clypy"
+        "url": "https://www.producthunt.com/products/context-dev"
       },
       {
-        "date": "16 Ara",
-        "source": "Simon Willison",
-        "title": "datasette 1.0a49",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p>\n        <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/",
-        "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+        "date": "17 Ara",
+        "source": "Product Hunt",
+        "title": "Hermes Mobile",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/hermes-4"
       },
       {
-        "date": "16 Ara",
+        "date": "17 Ara",
         "source": "Product Hunt",
-        "title": "Insta360 Toast",
+        "title": "Metergraph Fine Tuned Models",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/insta-360"
+        "url": "https://www.producthunt.com/products/metergraph"
       },
       {
-        "date": "16 Ara",
+        "date": "17 Ara",
         "source": "Product Hunt",
-        "title": "Opendive",
+        "title": "Google Maps Driving Simulator",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/opendive-2"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Product Hunt",
-        "title": "Nemotron 3.5 Decision",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/nvidia"
+        "url": "https://www.producthunt.com/products/google-maps-driving-simulator"
       },
       {
         "date": "16 Ara",
         "source": "Product Hunt",
-        "title": "Willow Notetaker",
+        "title": "Caramel-2",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/willow-voice"
+        "url": "https://www.producthunt.com/products/caramel-2-3"
       },
       {
-        "date": "15 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-agent-sandbox-sprites 0.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p>\n        <p>A new plugin for <a href=\"https://agent.data",
-        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "InferCloud",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/infercloud"
+      },
+      {
+        "date": "16 Ara",
+        "source": "Product Hunt",
+        "title": "Mailspring 2.0",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/mailspring"
       }
     ]
   }
