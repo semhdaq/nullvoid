@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-17T11:58:52.367Z",
+  "generated_at": "2026-12-17T17:37:40.676Z",
   "generated_at_tr": "17 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "17 Ara",
+        "source": "The Verge",
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+      },
+      {
+        "date": "17 Ara",
+        "source": "The Verge",
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users ",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      },
+      {
+        "date": "17 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The",
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+      },
       {
         "date": "17 Ara",
         "source": "MIT Tech Review",
@@ -30,27 +51,6 @@
         "title": "You can talk to Muse on Meta’s AI smart glasses now",
         "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-      },
-      {
-        "date": "16 Ara",
-        "source": "The Verge",
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris ",
-        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
-      },
-      {
-        "date": "16 Ara",
-        "source": "The Verge",
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-      },
-      {
-        "date": "16 Ara",
-        "source": "The Verge",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in",
-        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
       }
     ],
     "kod": [
