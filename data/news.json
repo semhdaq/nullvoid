@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-18T11:40:58.891Z",
+  "generated_at": "2026-12-18T16:58:55.028Z",
   "generated_at_tr": "18 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "18 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Understanding evals, Part 1: Machine learning evaluation",
+        "desc": "",
+        "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/"
+      },
+      {
+        "date": "18 Ara",
+        "source": "The Verge",
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      },
       {
         "date": "18 Ara",
         "source": "MIT Tech Review",
@@ -14,7 +28,7 @@
         "date": "18 Ara",
         "source": "MIT Tech Review",
         "title": "The shocking methane math of the data center boom",
-        "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data cente",
+        "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
         "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
       },
       {
@@ -37,23 +51,23 @@
         "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
         "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      },
-      {
-        "date": "17 Ara",
-        "source": "Product Hunt",
-        "title": "Neural Canvas",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/neural-canvas-3"
-      },
-      {
-        "date": "17 Ara",
-        "source": "GitHub Blog",
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "desc": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion pick",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
       }
     ],
     "kod": [
+      {
+        "date": "18 Ara",
+        "source": "GitHub Blog",
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "desc": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+      },
+      {
+        "date": "18 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: Changing Hollywood’s longevity narrative",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
+        "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      },
       {
         "date": "18 Ara",
         "source": "Simon Willison",
@@ -88,23 +102,16 @@
         "title": "re2-pyodide v1.1.20261208",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p>\n        <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provid",
         "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Enrichments (Datasette Advent Day 16)",
-        "desc": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p>\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for t",
-        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Simon Willison",
-        "title": "xkcd 3338: Internet Friends",
-        "desc": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p>\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    <p><small></small>Via <a href=\"https://lobste.",
-        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
       }
     ],
     "arac": [
+      {
+        "date": "18 Ara",
+        "source": "Product Hunt",
+        "title": "Purrsuit",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/purrsuit-2"
+      },
       {
         "date": "18 Ara",
         "source": "Product Hunt",
@@ -146,13 +153,6 @@
         "title": "Radiq",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/radiq"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "FindMeProfit",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/findmeprofit"
       }
     ]
   }
