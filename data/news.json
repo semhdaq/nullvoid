@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-18T16:58:55.028Z",
+  "generated_at": "2026-12-18T21:21:20.058Z",
   "generated_at_tr": "18 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "18 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+        "desc": "",
+        "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/"
+      },
       {
         "date": "18 Ara",
         "source": "Stack Overflow Blog",
@@ -44,13 +51,6 @@
         "title": "llm-openai-via-codex 0.1a1",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the latest LLM releases. I",
         "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "The Verge",
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
       }
     ],
     "kod": [
