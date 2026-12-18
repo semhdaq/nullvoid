@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-17T21:33:55.974Z",
-  "generated_at_tr": "17 Ara 2026",
+  "generated_at": "2026-12-18T02:54:22.329Z",
+  "generated_at_tr": "18 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "18 Ara",
+        "source": "The Verge",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      },
+      {
+        "date": "17 Ara",
+        "source": "GitHub Blog",
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "desc": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion pick",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      },
+      {
+        "date": "17 Ara",
+        "source": "The Verge",
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "desc": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o",
+        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+      },
       {
         "date": "17 Ara",
         "source": "The Verge",
@@ -30,30 +51,16 @@
         "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
         "desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an",
         "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
-      },
-      {
-        "date": "17 Ara",
-        "source": "The Verge",
-        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-        "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users ",
-        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-      },
-      {
-        "date": "17 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The",
-        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
-      },
-      {
-        "date": "17 Ara",
-        "source": "MIT Tech Review",
-        "title": "Why is the world so worried about China’s control of rare earths?",
-        "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
-        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
       }
     ],
     "kod": [
+      {
+        "date": "18 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Gilad Edelman",
+        "desc": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+      },
       {
         "date": "17 Ara",
         "source": "Simon Willison",
@@ -95,16 +102,16 @@
         "title": "California Brown Pelican",
         "desc": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><im",
         "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Product Hunt",
-        "title": "SideChime",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/sidechime"
       }
     ],
     "arac": [
+      {
+        "date": "17 Ara",
+        "source": "Simon Willison",
+        "title": "UK mountains in the Grand Canyon",
+        "desc": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p>\n        <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into",
+        "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+      },
       {
         "date": "17 Ara",
         "source": "Product Hunt",
@@ -146,13 +153,6 @@
         "title": "Caramel-2",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/caramel-2-3"
-      },
-      {
-        "date": "16 Ara",
-        "source": "Product Hunt",
-        "title": "InferCloud",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/infercloud"
       }
     ]
   }
