@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-18T21:21:20.058Z",
-  "generated_at_tr": "18 Ara 2026",
+  "generated_at": "2026-12-19T02:50:34.209Z",
+  "generated_at_tr": "19 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "18 Ara",
+        "source": "The Verge",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      {
+        "date": "18 Ara",
+        "source": "The Verge",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      },
       {
         "date": "18 Ara",
         "source": "Stack Overflow Blog",
@@ -27,7 +41,7 @@
       {
         "date": "18 Ara",
         "source": "MIT Tech Review",
-        "title": "Why people aren’t always onboard with longevity research",
+        "title": "Why people aren’t always on board with longevity research",
         "desc": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
         "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
       },
@@ -37,23 +51,23 @@
         "title": "The shocking methane math of the data center boom",
         "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
         "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-      },
+      }
+    ],
+    "kod": [
       {
         "date": "18 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Harnessing the cache to make your favorite AI faster",
-        "desc": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team, about preserving prompt cache i",
-        "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/"
+        "source": "Simon Willison",
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent tod",
+        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
       },
       {
         "date": "18 Ara",
         "source": "Simon Willison",
-        "title": "llm-openai-via-codex 0.1a1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the latest LLM releases. I",
-        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-      }
-    ],
-    "kod": [
+        "title": "ijson-pyodide 3.6.0.post1",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">r",
+        "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+      },
       {
         "date": "18 Ara",
         "source": "GitHub Blog",
@@ -88,23 +102,30 @@
         "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "desc": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href=\"https://datasette.",
         "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
-      },
-      {
-        "date": "17 Ara",
-        "source": "Product Hunt",
-        "title": "stepinside",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/stepinside"
-      },
-      {
-        "date": "17 Ara",
-        "source": "Simon Willison",
-        "title": "re2-pyodide v1.1.20261208",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p>\n        <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provid",
-        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
       }
     ],
     "arac": [
+      {
+        "date": "18 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-import-from-url 0.1a1",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p>\n        <p>The other of the two new plugins demonstrated in <a href",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+      },
+      {
+        "date": "18 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-open-data-search 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p>\n        <p>One of the two new plugins demonstrated in <a href=\"ht",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+      },
+      {
+        "date": "18 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-unsafe-root-for-all 0.1a0",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the fu",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+      },
       {
         "date": "18 Ara",
         "source": "Product Hunt",
@@ -132,27 +153,6 @@
         "title": "Gamabl",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/gamabl"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "Vaultite",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vaultite"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "Ichi Go",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ichi-go"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "Radiq",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/radiq"
       }
     ]
   }
