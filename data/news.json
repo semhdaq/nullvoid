@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-19T11:07:26.932Z",
+  "generated_at": "2026-12-19T16:07:25.132Z",
   "generated_at_tr": "19 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "19 Ara",
+        "source": "The Verge",
+        "title": "The year AI got better, and the backlash got worse",
+        "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to age",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      },
+      {
+        "date": "19 Ara",
+        "source": "The Verge",
+        "title": "Of course AI can’t make GTA VI",
+        "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+      },
       {
         "date": "18 Ara",
         "source": "The Verge",
@@ -37,23 +51,16 @@
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-      },
-      {
-        "date": "18 Ara",
-        "source": "MIT Tech Review",
-        "title": "Why people aren’t always on board with longevity research",
-        "desc": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
-        "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "MIT Tech Review",
-        "title": "The shocking methane math of the data center boom",
-        "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
-        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
       }
     ],
     "kod": [
+      {
+        "date": "19 Ara",
+        "source": "The Verge",
+        "title": "Our favorite Installer things of 2026",
+        "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis we",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+      },
       {
         "date": "18 Ara",
         "source": "Simon Willison",
@@ -95,13 +102,6 @@
         "title": "Quoting Hang Xu",
         "desc": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex product",
         "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Gilad Edelman",
-        "desc": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to",
-        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
       }
     ],
     "arac": [
@@ -136,6 +136,13 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
+        "title": "TinySearch",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/tinysearch"
+      },
+      {
+        "date": "18 Ara",
+        "source": "Product Hunt",
         "title": "Spitball",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/spitball"
@@ -143,16 +150,9 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Vaultite",
+        "title": "Gamabl",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vaultite"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "Ichi Go",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ichi-go"
+        "url": "https://www.producthunt.com/products/gamabl"
       }
     ]
   }
