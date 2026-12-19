@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:07:25.132Z",
+  "generated_at": "2026-12-19T20:38:23.230Z",
   "generated_at_tr": "19 Ara 2026",
   "categories": {
     "ai": [
@@ -129,13 +129,6 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Purrsuit",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/purrsuit-2"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
         "title": "TinySearch",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/tinysearch"
@@ -143,16 +136,23 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Spitball",
+        "title": "Vaultite",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/spitball"
+        "url": "https://www.producthunt.com/products/vaultite"
       },
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Gamabl",
+        "title": "Ichi Go",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/gamabl"
+        "url": "https://www.producthunt.com/products/ichi-go"
+      },
+      {
+        "date": "18 Ara",
+        "source": "Product Hunt",
+        "title": "Radiq",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/radiq"
       }
     ]
   }
