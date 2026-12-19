@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:50:34.209Z",
+  "generated_at": "2026-12-19T11:07:26.932Z",
   "generated_at_tr": "19 Ara 2026",
   "categories": {
     "ai": [
@@ -77,6 +77,13 @@
       },
       {
         "date": "18 Ara",
+        "source": "Product Hunt",
+        "title": "HeyGen Identity Vault",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/heygen"
+      },
+      {
+        "date": "18 Ara",
         "source": "MIT Tech Review",
         "title": "The Download: Changing Hollywood’s longevity narrative",
         "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
@@ -95,13 +102,6 @@
         "title": "Quoting Gilad Edelman",
         "desc": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to",
         "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
-      },
-      {
-        "date": "17 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href=\"https://datasette.",
-        "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
       }
     ],
     "arac": [
@@ -136,13 +136,6 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "TinySearch",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/tinysearch"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
         "title": "Spitball",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/spitball"
@@ -150,9 +143,16 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Gamabl",
+        "title": "Vaultite",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/gamabl"
+        "url": "https://www.producthunt.com/products/vaultite"
+      },
+      {
+        "date": "18 Ara",
+        "source": "Product Hunt",
+        "title": "Ichi Go",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/ichi-go"
       }
     ]
   }
