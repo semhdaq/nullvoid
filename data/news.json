@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-20T02:33:13.916Z",
+  "generated_at": "2026-12-20T16:24:13.250Z",
   "generated_at_tr": "20 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "20 Ara",
+        "source": "The Verge",
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "desc": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathe",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      },
       {
         "date": "19 Ara",
         "source": "Simon Willison",
@@ -44,13 +51,6 @@
         "title": "Prompts aren't guardrails: securing AI agents at the API layer",
         "desc": "",
         "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Understanding evals, Part 1: Machine learning evaluation",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/"
       }
     ],
     "kod": [
@@ -106,6 +106,13 @@
     ],
     "arac": [
       {
+        "date": "20 Ara",
+        "source": "Product Hunt",
+        "title": "Tarry",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/tarry"
+      },
+      {
         "date": "18 Ara",
         "source": "Simon Willison",
         "title": "datasette-import-from-url 0.1a1",
@@ -129,16 +136,16 @@
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "TinySearch",
+        "title": "Aureum",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/tinysearch"
+        "url": "https://www.producthunt.com/products/aureum-3"
       },
       {
         "date": "18 Ara",
         "source": "Product Hunt",
-        "title": "Vaultite",
+        "title": "Rocky",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vaultite"
+        "url": "https://www.producthunt.com/products/rocky-2"
       },
       {
         "date": "18 Ara",
@@ -146,13 +153,6 @@
         "title": "Ichi Go",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/ichi-go"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "Radiq",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/radiq"
       }
     ]
   }
