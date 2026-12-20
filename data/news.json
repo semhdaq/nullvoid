@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-19T20:38:23.230Z",
-  "generated_at_tr": "19 Ara 2026",
+  "generated_at": "2026-12-20T02:33:13.916Z",
+  "generated_at_tr": "20 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "19 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Maciej Cegłowski",
+        "desc": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them",
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      },
       {
         "date": "19 Ara",
         "source": "The Verge",
@@ -44,16 +51,16 @@
         "title": "Understanding evals, Part 1: Machine learning evaluation",
         "desc": "",
         "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "The Verge",
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
       }
     ],
     "kod": [
+      {
+        "date": "19 Ara",
+        "source": "Simon Willison",
+        "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA behind-the-scenes look ",
+        "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+      },
       {
         "date": "19 Ara",
         "source": "The Verge",
@@ -95,13 +102,6 @@
         "title": "The Download: Changing Hollywood’s longevity narrative",
         "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
         "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Hang Xu",
-        "desc": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex product",
-        "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
       }
     ],
     "arac": [
