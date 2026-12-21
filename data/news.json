@@ -1,14 +1,42 @@
 {
-  "generated_at": "2026-12-21T02:51:10.730Z",
+  "generated_at": "2026-12-21T13:39:38.940Z",
   "generated_at_tr": "21 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "21 Ara",
+        "source": "MIT Tech Review",
+        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
+        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+      },
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "When we look at AI all we see is ourselves",
+        "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+      },
+      {
+        "date": "21 Ara",
+        "source": "MIT Tech Review",
+        "title": "The six worst technologies of 2026",
+        "desc": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the",
+        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+      },
       {
         "date": "21 Ara",
         "source": "The Verge",
         "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      },
+      {
+        "date": "20 Ara",
+        "source": "Product Hunt",
+        "title": "Raycast Agents",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/raycast"
       },
       {
         "date": "20 Ara",
@@ -23,34 +51,6 @@
         "title": "Quoting Maciej Cegłowski",
         "desc": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them",
         "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-      },
-      {
-        "date": "19 Ara",
-        "source": "The Verge",
-        "title": "The year AI got better, and the backlash got worse",
-        "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to age",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-      },
-      {
-        "date": "19 Ara",
-        "source": "The Verge",
-        "title": "Of course AI can’t make GTA VI",
-        "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn",
-        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-      },
-      {
-        "date": "18 Ara",
-        "source": "The Verge",
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-      },
-      {
-        "date": "18 Ara",
-        "source": "The Verge",
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department",
-        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       }
     ],
     "kod": [
@@ -106,53 +106,53 @@
     ],
     "arac": [
       {
+        "date": "21 Ara",
+        "source": "Product Hunt",
+        "title": "A1152 Mouse Performance",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/a1152-mouse-performance"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Product Hunt",
+        "title": "Suno Spin",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/suno"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Product Hunt",
+        "title": "Readwise Books",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/readwise"
+      },
+      {
         "date": "20 Ara",
         "source": "Product Hunt",
-        "title": "Tarry",
+        "title": "Cape",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/tarry"
+        "url": "https://www.producthunt.com/products/cape-2"
       },
       {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-import-from-url 0.1a1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p>\n        <p>The other of the two new plugins demonstrated in <a href",
-        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-open-data-search 0.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p>\n        <p>One of the two new plugins demonstrated in <a href=\"ht",
-        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-unsafe-root-for-all 0.1a0",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the fu",
-        "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
-      },
-      {
-        "date": "18 Ara",
+        "date": "20 Ara",
         "source": "Product Hunt",
-        "title": "Aureum",
+        "title": "WhatsUp",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/aureum-3"
+        "url": "https://www.producthunt.com/products/whatsup"
       },
       {
-        "date": "18 Ara",
+        "date": "20 Ara",
         "source": "Product Hunt",
-        "title": "Rocky",
+        "title": "Lomra",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/rocky-2"
+        "url": "https://www.producthunt.com/products/lomra"
       },
       {
-        "date": "18 Ara",
+        "date": "20 Ara",
         "source": "Product Hunt",
-        "title": "Spitball",
+        "title": "Descript Expand Frame & Erase",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/spitball"
+        "url": "https://www.producthunt.com/products/descript"
       }
     ]
   }
