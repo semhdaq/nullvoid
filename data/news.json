@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-20T20:49:50.683Z",
-  "generated_at_tr": "20 Ara 2026",
+  "generated_at": "2026-12-21T02:51:10.730Z",
+  "generated_at_tr": "21 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      },
       {
         "date": "20 Ara",
         "source": "The Verge",
@@ -44,16 +51,16 @@
         "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department",
         "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Prompts aren't guardrails: securing AI agents at the API layer",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/"
       }
     ],
     "kod": [
+      {
+        "date": "20 Ara",
+        "source": "Simon Willison",
+        "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-20-datasette-lite-web-component\">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p>\n<a href=\"https://lite.datasette.io/\">Datasette Lite",
+        "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      },
       {
         "date": "19 Ara",
         "source": "Simon Willison",
@@ -95,13 +102,6 @@
         "title": "HeyGen Identity Vault",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/heygen"
-      },
-      {
-        "date": "18 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: Changing Hollywood’s longevity narrative",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
-        "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
       }
     ],
     "arac": [
