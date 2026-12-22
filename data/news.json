@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-21T13:39:38.940Z",
+  "generated_at": "2026-12-21T23:51:46.342Z",
   "generated_at_tr": "21 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "21 Ara",
+        "source": "MIT Tech Review",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      },
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "So Your Agent Is Testing Its Own Assumptions",
+        "desc": "",
+        "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/"
+      },
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "desc": "This interview has been lightly edited by length and clarity. \nGreg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of ",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+      },
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      },
       {
         "date": "21 Ara",
         "source": "MIT Tech Review",
@@ -16,44 +51,37 @@
         "title": "When we look at AI all we see is ourselves",
         "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-      },
-      {
-        "date": "21 Ara",
-        "source": "MIT Tech Review",
-        "title": "The six worst technologies of 2026",
-        "desc": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the",
-        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
-      },
-      {
-        "date": "21 Ara",
-        "source": "The Verge",
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-      },
-      {
-        "date": "20 Ara",
-        "source": "Product Hunt",
-        "title": "Raycast Agents",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/raycast"
-      },
-      {
-        "date": "20 Ara",
-        "source": "The Verge",
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "desc": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathe",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-      },
-      {
-        "date": "19 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Maciej Cegłowski",
-        "desc": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them",
-        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
       }
     ],
     "kod": [
+      {
+        "date": "21 Ara",
+        "source": "The Verge",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette Files (Datasette Advent Day 21)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin th",
+        "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+        "desc": "Before the new results drop, let's see what  previous years looked like.",
+        "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"
+      },
+      {
+        "date": "21 Ara",
+        "source": "GitHub Blog",
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "desc": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      },
       {
         "date": "20 Ara",
         "source": "Simon Willison",
@@ -74,37 +102,16 @@
         "title": "Our favorite Installer things of 2026",
         "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis we",
         "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent tod",
-        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Simon Willison",
-        "title": "ijson-pyodide 3.6.0.post1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">r",
-        "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "GitHub Blog",
-        "title": "Adding custom CodeQL queries to Code Scanning",
-        "desc": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
-      },
-      {
-        "date": "18 Ara",
-        "source": "Product Hunt",
-        "title": "HeyGen Identity Vault",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/heygen"
       }
     ],
     "arac": [
+      {
+        "date": "21 Ara",
+        "source": "GitHub Blog",
+        "title": "Highlights from Git 2.98",
+        "desc": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on ",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      },
       {
         "date": "21 Ara",
         "source": "Product Hunt",
@@ -146,13 +153,6 @@
         "title": "Lomra",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/lomra"
-      },
-      {
-        "date": "20 Ara",
-        "source": "Product Hunt",
-        "title": "Descript Expand Frame & Erase",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/descript"
       }
     ]
   }
