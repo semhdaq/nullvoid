@@ -1,59 +1,66 @@
 {
-  "generated_at": "2026-12-21T23:51:46.342Z",
-  "generated_at_tr": "21 Ara 2026",
+  "generated_at": "2026-12-22T22:33:32.226Z",
+  "generated_at_tr": "22 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "21 Ara",
-        "source": "MIT Tech Review",
-        "title": "Why biologists sense an AI reckoning ahead",
-        "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
-        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-      },
-      {
-        "date": "21 Ara",
+        "date": "22 Ara",
         "source": "The Verge",
-        "title": "Anthropic debuts new models with controversial restrictions on AI research",
-        "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
       },
       {
-        "date": "21 Ara",
+        "date": "22 Ara",
+        "source": "GitHub Blog",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "desc": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      },
+      {
+        "date": "22 Ara",
         "source": "Stack Overflow Blog",
-        "title": "So Your Agent Is Testing Its Own Assumptions",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/"
+        "title": "Coding agents are giving everyone decision fatigue",
+        "desc": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
+        "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
       },
       {
-        "date": "21 Ara",
+        "date": "22 Ara",
         "source": "The Verge",
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "desc": "This interview has been lightly edited by length and clarity. \nGreg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of ",
-        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "desc": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
       },
       {
-        "date": "21 Ara",
-        "source": "The Verge",
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh",
-        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-      },
-      {
-        "date": "21 Ara",
+        "date": "22 Ara",
         "source": "MIT Tech Review",
-        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
-        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of t",
+        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
       },
       {
-        "date": "21 Ara",
+        "date": "22 Ara",
         "source": "The Verge",
-        "title": "When we look at AI all we see is ourselves",
-        "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+        "title": "Meta Muses can now talk to each other",
+        "desc": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      },
+      {
+        "date": "22 Ara",
+        "source": "MIT Tech Review",
+        "title": "AI in science: 5 existential questions, answered",
+        "desc": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
       }
     ],
     "kod": [
+      {
+        "date": "22 Ara",
+        "source": "MIT Tech Review",
+        "title": "MIT Technology Review’s most popular stories of 2026",
+        "desc": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati",
+        "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+      },
       {
         "date": "21 Ara",
         "source": "The Verge",
@@ -95,64 +102,57 @@
         "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
         "desc": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA behind-the-scenes look ",
         "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
-      },
-      {
-        "date": "19 Ara",
-        "source": "The Verge",
-        "title": "Our favorite Installer things of 2026",
-        "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis we",
-        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
       }
     ],
     "arac": [
       {
-        "date": "21 Ara",
-        "source": "GitHub Blog",
-        "title": "Highlights from Git 2.98",
-        "desc": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on ",
-        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
-      },
-      {
-        "date": "21 Ara",
+        "date": "22 Ara",
         "source": "Product Hunt",
-        "title": "A1152 Mouse Performance",
+        "title": "Prohostings",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/a1152-mouse-performance"
+        "url": "https://www.producthunt.com/products/prohostings"
+      },
+      {
+        "date": "22 Ara",
+        "source": "Product Hunt",
+        "title": "String",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/string-3"
+      },
+      {
+        "date": "22 Ara",
+        "source": "Product Hunt",
+        "title": "Kimi K3.2 Flash",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/kimi-ai-assistant"
+      },
+      {
+        "date": "22 Ara",
+        "source": "Product Hunt",
+        "title": "Shell",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/shopify"
       },
       {
         "date": "21 Ara",
         "source": "Product Hunt",
-        "title": "Suno Spin",
+        "title": "Muse Network by Meta",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/muse-by-meta"
+      },
+      {
+        "date": "21 Ara",
+        "source": "Product Hunt",
+        "title": "Suno Studio 2.1",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/suno"
       },
       {
         "date": "21 Ara",
         "source": "Product Hunt",
-        "title": "Readwise Books",
+        "title": "LFM3-DFlash2",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/readwise"
-      },
-      {
-        "date": "20 Ara",
-        "source": "Product Hunt",
-        "title": "Cape",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/cape-2"
-      },
-      {
-        "date": "20 Ara",
-        "source": "Product Hunt",
-        "title": "WhatsUp",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/whatsup"
-      },
-      {
-        "date": "20 Ara",
-        "source": "Product Hunt",
-        "title": "Lomra",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/lomra"
+        "url": "https://www.producthunt.com/products/lfm2"
       }
     ]
   }
