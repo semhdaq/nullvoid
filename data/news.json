@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-23T03:47:31.919Z",
+  "generated_at": "2026-12-23T12:46:45.841Z",
   "generated_at_tr": "23 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "23 Ara",
+        "source": "The Verge",
+        "title": "No human in the loop",
+        "desc": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so a",
+        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+      },
+      {
+        "date": "23 Ara",
+        "source": "The Verge",
+        "title": "This $99 phone has a vibe-codable OS",
+        "desc": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to ",
+        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+      },
+      {
+        "date": "23 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Boris Cherny",
+        "desc": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months",
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+      },
+      {
+        "date": "23 Ara",
+        "source": "MIT Tech Review",
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "desc": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I ",
+        "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
+      },
       {
         "date": "22 Ara",
         "source": "Simon Willison",
@@ -23,34 +51,6 @@
         "title": "Mathematicians challenge OpenAI to show its receipts",
         "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-      },
-      {
-        "date": "22 Ara",
-        "source": "GitHub Blog",
-        "title": "What if your data analytics agent can learn in between requests?",
-        "desc": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Coding agents are giving everyone decision fatigue",
-        "desc": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
-        "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "The Verge",
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "desc": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-      },
-      {
-        "date": "22 Ara",
-        "source": "MIT Tech Review",
-        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-        "desc": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of t",
-        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
       }
     ],
     "kod": [
@@ -77,6 +77,13 @@
       },
       {
         "date": "22 Ara",
+        "source": "Product Hunt",
+        "title": "Ideogram 4.6 Layerize",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/ideogram"
+      },
+      {
+        "date": "22 Ara",
         "source": "MIT Tech Review",
         "title": "MIT Technology Review’s most popular stories of 2026",
         "desc": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati",
@@ -95,64 +102,57 @@
         "title": "Datasette Files (Datasette Advent Day 21)",
         "desc": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin th",
         "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
-      },
-      {
-        "date": "21 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
-        "desc": "Before the new results drop, let's see what  previous years looked like.",
-        "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"
       }
     ],
     "arac": [
       {
-        "date": "22 Ara",
+        "date": "23 Ara",
+        "source": "The Verge",
+        "title": "Meta is glasslighting me on smart glasses privacy",
+        "desc": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature o",
+        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+      },
+      {
+        "date": "23 Ara",
         "source": "Product Hunt",
-        "title": "Prohostings",
+        "title": "Lelu",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/prohostings"
+        "url": "https://www.producthunt.com/products/lelu-ai"
+      },
+      {
+        "date": "23 Ara",
+        "source": "Product Hunt",
+        "title": "Osaurus for iPhone and iPad",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/osaurus"
+      },
+      {
+        "date": "23 Ara",
+        "source": "Product Hunt",
+        "title": "Snugward",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/snugward"
       },
       {
         "date": "22 Ara",
         "source": "Product Hunt",
-        "title": "String",
+        "title": "Bob",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/string-3"
+        "url": "https://www.producthunt.com/products/bob-6"
       },
       {
         "date": "22 Ara",
         "source": "Product Hunt",
-        "title": "Kimi K3.2 Flash",
+        "title": "Devin for iPhone and iPad",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/kimi-ai-assistant"
+        "url": "https://www.producthunt.com/products/devin-bots"
       },
       {
         "date": "22 Ara",
         "source": "Product Hunt",
-        "title": "Shell",
+        "title": "Things MCP",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/shopify"
-      },
-      {
-        "date": "21 Ara",
-        "source": "Product Hunt",
-        "title": "Muse Network by Meta",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/muse-by-meta"
-      },
-      {
-        "date": "21 Ara",
-        "source": "Product Hunt",
-        "title": "Suno Studio 2.1",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/suno"
-      },
-      {
-        "date": "21 Ara",
-        "source": "Product Hunt",
-        "title": "LFM3-DFlash2",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/lfm2"
+        "url": "https://www.producthunt.com/products/things"
       }
     ]
   }
