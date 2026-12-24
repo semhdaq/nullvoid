@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:20:37.011Z",
-  "generated_at_tr": "23 Ara 2026",
+  "generated_at": "2026-12-24T03:51:10.695Z",
+  "generated_at_tr": "24 Ara 2026",
   "categories": {
     "ai": [
       {
@@ -56,6 +56,13 @@
     "kod": [
       {
         "date": "23 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a n",
+        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+      },
+      {
+        "date": "23 Ara",
         "source": "MIT Tech Review",
         "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
         "desc": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had",
@@ -95,13 +102,6 @@
         "title": "Perplexity Search API",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/perplexity-ai"
-      },
-      {
-        "date": "22 Ara",
-        "source": "MIT Tech Review",
-        "title": "MIT Technology Review’s most popular stories of 2026",
-        "desc": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati",
-        "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
       }
     ],
     "arac": [
