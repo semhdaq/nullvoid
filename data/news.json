@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-25T03:36:19.925Z",
+  "generated_at": "2026-12-25T12:43:45.712Z",
   "generated_at_tr": "25 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "25 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "A Markdown file isn’t a guardrail",
+        "desc": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+        "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
+      },
       {
         "date": "24 Ara",
         "source": "The Verge",
@@ -33,27 +40,27 @@
       },
       {
         "date": "24 Ara",
+        "source": "Product Hunt",
+        "title": "Sound Generation in ChatGPT and Codex",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/chatgpt"
+      },
+      {
+        "date": "24 Ara",
         "source": "MIT Tech Review",
         "title": "AI is giving people an extreme case of future shock",
         "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-      },
-      {
-        "date": "23 Ara",
-        "source": "MIT Tech Review",
-        "title": "The problem with crop-based jet fuel",
-        "desc": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made fr",
-        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-      },
-      {
-        "date": "23 Ara",
-        "source": "MIT Tech Review",
-        "title": "See the data behind our investigation of deaths at the border",
-        "desc": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
-        "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
       }
     ],
     "kod": [
+      {
+        "date": "25 Ara",
+        "source": "The Verge",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      },
       {
         "date": "24 Ara",
         "source": "Simon Willison",
@@ -95,64 +102,57 @@
         "title": "datasette-export-database 0.3a3",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a databas",
         "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "Simon Willison",
-        "title": "asgi-gzip 0.4",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compressio",
-        "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
       }
     ],
     "arac": [
       {
-        "date": "24 Ara",
-        "source": "The Verge",
-        "title": "The night sky is not your server farm",
-        "desc": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is l",
-        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+        "date": "25 Ara",
+        "source": "Simon Willison",
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Data",
+        "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+      },
+      {
+        "date": "25 Ara",
+        "source": "MIT Tech Review",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "desc": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea",
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      },
+      {
+        "date": "25 Ara",
+        "source": "Product Hunt",
+        "title": "Neutrino-2",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/neutrino-2"
       },
       {
         "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "Skylight",
+        "title": "Hey Mint",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/skylight-5"
+        "url": "https://www.producthunt.com/products/hey-mint"
       },
       {
         "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "PlainReq",
+        "title": "Bun 1.5",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/plainreq"
+        "url": "https://www.producthunt.com/products/bun-4"
       },
       {
-        "date": "23 Ara",
+        "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "Fastdive",
+        "title": "Comilla",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/fastdive"
+        "url": "https://www.producthunt.com/products/comilla"
       },
       {
-        "date": "23 Ara",
+        "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "Clips Collect",
+        "title": "Vercel Drives",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/clips-collect"
-      },
-      {
-        "date": "23 Ara",
-        "source": "Product Hunt",
-        "title": "n8n Werk",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/n8n-io"
-      },
-      {
-        "date": "23 Ara",
-        "source": "Product Hunt",
-        "title": "Railway Express",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/railway-2"
+        "url": "https://www.producthunt.com/products/vercel"
       }
     ]
   }
