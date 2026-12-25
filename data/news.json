@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-25T12:43:45.712Z",
+  "generated_at": "2026-12-25T22:14:34.848Z",
   "generated_at_tr": "25 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "25 Ara",
+        "source": "Simon Willison",
+        "title": "Pelican brass band Christmas carols",
+        "desc": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to",
+        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+      },
+      {
+        "date": "25 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "AI is becoming a second brain at the expense of your first one",
+        "desc": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
+      },
       {
         "date": "25 Ara",
         "source": "Stack Overflow Blog",
@@ -37,20 +51,6 @@
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "desc": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Product Hunt",
-        "title": "Sound Generation in ChatGPT and Codex",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/chatgpt"
-      },
-      {
-        "date": "24 Ara",
-        "source": "MIT Tech Review",
-        "title": "AI is giving people an extreme case of future shock",
-        "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
       }
     ],
     "kod": [
@@ -129,7 +129,7 @@
       {
         "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "Hey Mint",
+        "title": "HeyMint",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/hey-mint"
       },
