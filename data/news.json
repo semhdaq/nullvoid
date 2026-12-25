@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:16:10.242Z",
-  "generated_at_tr": "24 Ara 2026",
+  "generated_at": "2026-12-25T03:36:19.925Z",
+  "generated_at_tr": "25 Ara 2026",
   "categories": {
     "ai": [
       {
@@ -55,6 +55,13 @@
     ],
     "kod": [
       {
+        "date": "24 Ara",
+        "source": "Simon Willison",
+        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Ale",
+        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      },
+      {
         "date": "23 Ara",
         "source": "Simon Willison",
         "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -95,13 +102,6 @@
         "title": "asgi-gzip 0.4",
         "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compressio",
         "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "Product Hunt",
-        "title": "Ideogram 4.6 Layerize",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ideogram"
       }
     ],
     "arac": [
