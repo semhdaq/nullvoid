@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-26T03:33:14.785Z",
+  "generated_at": "2026-12-26T17:24:41.834Z",
   "generated_at_tr": "26 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "26 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Sholto Douglas, Anthropic",
+        "desc": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the s",
+        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      },
       {
         "date": "25 Ara",
         "source": "Simon Willison",
@@ -16,6 +23,13 @@
         "title": "AI is becoming a second brain at the expense of your first one",
         "desc": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
         "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
+      },
+      {
+        "date": "25 Ara",
+        "source": "Product Hunt",
+        "title": "Google Flow Agent",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/google-flow"
       },
       {
         "date": "25 Ara",
@@ -37,20 +51,6 @@
         "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
         "desc": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our an",
         "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
-      },
-      {
-        "date": "24 Ara",
-        "source": "The Verge",
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "desc": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-      },
-      {
-        "date": "24 Ara",
-        "source": "The Verge",
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "desc": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
       }
     ],
     "kod": [
@@ -107,6 +107,13 @@
     "arac": [
       {
         "date": "25 Ara",
+        "source": "Product Hunt",
+        "title": "Google Stitch Skills",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/stitch-by-google"
+      },
+      {
+        "date": "25 Ara",
         "source": "Simon Willison",
         "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
         "desc": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Data",
@@ -121,6 +128,20 @@
       },
       {
         "date": "25 Ara",
+        "source": "Simon Willison",
+        "title": "datasette-sparklines 0.1",
+        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/",
+        "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+      },
+      {
+        "date": "25 Ara",
+        "source": "Product Hunt",
+        "title": "SolidCraft",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/solidcraft"
+      },
+      {
+        "date": "25 Ara",
         "source": "Product Hunt",
         "title": "Neutrino-2",
         "desc": "Discussion\n            |\n            Link",
@@ -129,30 +150,9 @@
       {
         "date": "24 Ara",
         "source": "Product Hunt",
-        "title": "HeyMint",
+        "title": "Hey Mint",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/hey-mint"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Product Hunt",
-        "title": "Bun 1.5",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/bun-4"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Product Hunt",
-        "title": "Comilla",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/comilla"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Product Hunt",
-        "title": "Vercel Drives",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vercel"
       }
     ]
   }
