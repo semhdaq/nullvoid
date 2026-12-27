@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-27T03:01:08.417Z",
+  "generated_at": "2026-12-27T12:13:22.931Z",
   "generated_at_tr": "27 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "27 Ara",
+        "source": "Simon Willison",
+        "title": "Endings and Beginnings",
+        "desc": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to c",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+      },
       {
         "date": "26 Ara",
         "source": "Simon Willison",
@@ -44,16 +51,30 @@
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "desc": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
-        "desc": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our an",
-        "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
       }
     ],
     "kod": [
+      {
+        "date": "27 Ara",
+        "source": "Simon Willison",
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "desc": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a",
+        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      },
+      {
+        "date": "26 Ara",
+        "source": "Product Hunt",
+        "title": "Reverse API Engineer",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/reverse-api-engineer"
+      },
+      {
+        "date": "26 Ara",
+        "source": "Product Hunt",
+        "title": "T3 Code v0.1.18",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/t3-code"
+      },
       {
         "date": "25 Ara",
         "source": "The Verge",
@@ -81,78 +102,57 @@
         "title": "“It builds” is not “it's trustworthy”",
         "desc": "",
         "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/"
-      },
-      {
-        "date": "23 Ara",
-        "source": "MIT Tech Review",
-        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-        "desc": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had",
-        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "Simon Willison",
-        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.data",
-        "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
-      },
-      {
-        "date": "22 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-export-database 0.3a3",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a databas",
-        "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
       }
     ],
     "arac": [
       {
-        "date": "25 Ara",
+        "date": "27 Ara",
         "source": "Product Hunt",
-        "title": "Google Stitch Skills",
+        "title": "Tower of HN",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/stitch-by-google"
+        "url": "https://www.producthunt.com/products/tower-of-hn"
       },
       {
-        "date": "25 Ara",
-        "source": "Simon Willison",
-        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Data",
-        "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
-      },
-      {
-        "date": "25 Ara",
-        "source": "MIT Tech Review",
-        "title": "Tiny trackers are unlocking the lives of insects",
-        "desc": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea",
-        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-      },
-      {
-        "date": "25 Ara",
-        "source": "Simon Willison",
-        "title": "datasette-sparklines 0.1",
-        "desc": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/",
-        "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
-      },
-      {
-        "date": "25 Ara",
+        "date": "27 Ara",
         "source": "Product Hunt",
-        "title": "SolidCraft",
+        "title": "Blood Browser",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/solidcraft"
+        "url": "https://www.producthunt.com/products/blood-browser"
       },
       {
-        "date": "25 Ara",
+        "date": "26 Ara",
         "source": "Product Hunt",
-        "title": "Neutrino-2",
+        "title": "Learning Loop Lab",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/neutrino-2"
+        "url": "https://www.producthunt.com/products/learning-loop-lab"
       },
       {
-        "date": "24 Ara",
+        "date": "26 Ara",
         "source": "Product Hunt",
-        "title": "Hey Mint",
+        "title": "whatthefuck.in",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/hey-mint"
+        "url": "https://www.producthunt.com/products/whatthefuck-in"
+      },
+      {
+        "date": "26 Ara",
+        "source": "Product Hunt",
+        "title": "Traversal: Remote Desktop",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/traversal-remote-desktop"
+      },
+      {
+        "date": "26 Ara",
+        "source": "Product Hunt",
+        "title": "KineForge Walker",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/kineforge-walker"
+      },
+      {
+        "date": "26 Ara",
+        "source": "Product Hunt",
+        "title": "ElevenLabs Voice Design v4",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/elevenlabs-academy"
       }
     ]
   }
