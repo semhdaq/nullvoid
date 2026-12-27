@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:13:22.931Z",
+  "generated_at": "2026-12-27T21:37:34.826Z",
   "generated_at_tr": "27 Ara 2026",
   "categories": {
     "ai": [
@@ -57,6 +57,13 @@
       {
         "date": "27 Ara",
         "source": "Simon Willison",
+        "title": "Publishing Git repos with a static site generator",
+        "desc": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">t",
+        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+      },
+      {
+        "date": "27 Ara",
+        "source": "Simon Willison",
         "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
         "desc": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a",
         "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
@@ -95,13 +102,6 @@
         "title": "Datasette Edit (Datasette Advent Day 23)",
         "desc": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a n",
         "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
-      },
-      {
-        "date": "23 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "“It builds” is not “it's trustworthy”",
-        "desc": "",
-        "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/"
       }
     ],
     "arac": [
@@ -152,7 +152,7 @@
         "source": "Product Hunt",
         "title": "ElevenLabs Voice Design v4",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/elevenlabs-academy"
+        "url": "https://www.producthunt.com/products/elevenlabs"
       }
     ]
   }
