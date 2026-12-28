@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-28T03:35:43.342Z",
+  "generated_at": "2026-12-28T14:56:42.530Z",
   "generated_at_tr": "28 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "28 Ara",
+        "source": "The Verge",
+        "title": "I’m ready to hand my inbox over to AI",
+        "desc": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the nex",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      },
+      {
+        "date": "28 Ara",
+        "source": "The Verge",
+        "title": "The year AI broke our faith in the written world",
+        "desc": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      },
+      {
+        "date": "28 Ara",
+        "source": "The Verge",
+        "title": "The AI race to where?",
+        "desc": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+      },
+      {
+        "date": "28 Ara",
+        "source": "MIT Tech Review",
+        "title": "This invisible light could make indoor air safer",
+        "desc": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      },
+      {
+        "date": "27 Ara",
+        "source": "Product Hunt",
+        "title": "Claude Cross-Project Messaging",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/claude"
+      },
       {
         "date": "27 Ara",
         "source": "Simon Willison",
@@ -16,41 +51,6 @@
         "title": "Quoting Sholto Douglas, Anthropic",
         "desc": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the s",
         "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-      },
-      {
-        "date": "25 Ara",
-        "source": "Simon Willison",
-        "title": "Pelican brass band Christmas carols",
-        "desc": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to",
-        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
-      },
-      {
-        "date": "25 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "AI is becoming a second brain at the expense of your first one",
-        "desc": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
-        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
-      },
-      {
-        "date": "25 Ara",
-        "source": "Product Hunt",
-        "title": "Google Flow Agent",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/google-flow"
-      },
-      {
-        "date": "25 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "A Markdown file isn’t a guardrail",
-        "desc": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
-        "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
-      },
-      {
-        "date": "24 Ara",
-        "source": "The Verge",
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "desc": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
       }
     ],
     "kod": [
@@ -106,6 +106,41 @@
     ],
     "arac": [
       {
+        "date": "28 Ara",
+        "source": "MIT Tech Review",
+        "title": "What’s next in space for 2027",
+        "desc": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+      },
+      {
+        "date": "28 Ara",
+        "source": "Product Hunt",
+        "title": "Willow Notetaker for iOS",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/willow-voice"
+      },
+      {
+        "date": "28 Ara",
+        "source": "Product Hunt",
+        "title": "ZigZag",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+      },
+      {
+        "date": "27 Ara",
+        "source": "Product Hunt",
+        "title": "Grind",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/grind-4"
+      },
+      {
+        "date": "27 Ara",
+        "source": "Product Hunt",
+        "title": "visiongrep",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/visiongrep"
+      },
+      {
         "date": "27 Ara",
         "source": "Product Hunt",
         "title": "Tower of HN",
@@ -118,41 +153,6 @@
         "title": "Blood Browser",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/blood-browser"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "Learning Loop Lab",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/learning-loop-lab"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "whatthefuck.in",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/whatthefuck-in"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "Traversal: Remote Desktop",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/traversal-remote-desktop"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "KineForge Walker",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/kineforge-walker"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "ElevenLabs Voice Design v4",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/elevenlabs"
       }
     ]
   }
