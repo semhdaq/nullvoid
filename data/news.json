@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-29T14:04:28.513Z",
+  "generated_at": "2026-12-29T22:53:58.833Z",
   "generated_at_tr": "29 Ara 2026",
   "categories": {
     "ai": [
       {
         "date": "29 Ara",
+        "source": "GitHub Blog",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "desc": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypo",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      {
+        "date": "29 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "The results of the 2026 Developer Survey are here!",
+        "desc": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.",
+        "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"
+      },
+      {
+        "date": "29 Ara",
         "source": "The Verge",
         "title": "PlayStation has been training AI on your personal data for months",
-        "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notificatio",
+        "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification",
         "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       },
       {
@@ -37,20 +51,6 @@
         "title": "How will we know when we’ve found life beyond Earth?",
         "desc": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
         "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "MIT Tech Review",
-        "title": "Four predictions for cybersecurity in 2027",
-        "desc": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week ",
-        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "What about Bob? The coding agent with governance baked in",
-        "desc": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
-        "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"
       }
     ],
     "kod": [
@@ -107,6 +107,13 @@
     "arac": [
       {
         "date": "29 Ara",
+        "source": "Simon Willison",
+        "title": "Datasette video advent calendar retrospective",
+        "desc": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I re",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      },
+      {
+        "date": "29 Ara",
         "source": "Product Hunt",
         "title": "Trinkets",
         "desc": "Discussion\n            |\n            Link",
@@ -146,13 +153,6 @@
         "title": "Geulsoe",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/geulsoe"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Product Hunt",
-        "title": "SwapCap",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/swapcap"
       }
     ]
   }
