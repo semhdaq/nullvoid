@@ -1,59 +1,66 @@
 {
-  "generated_at": "2026-12-29T01:18:57.847Z",
+  "generated_at": "2026-12-29T14:04:28.513Z",
   "generated_at_tr": "29 Ara 2026",
   "categories": {
     "ai": [
       {
-        "date": "28 Ara",
+        "date": "29 Ara",
         "source": "The Verge",
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        "title": "PlayStation has been training AI on your personal data for months",
+        "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notificatio",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       },
       {
-        "date": "28 Ara",
+        "date": "29 Ara",
         "source": "The Verge",
-        "title": "I’m ready to hand my inbox over to AI",
-        "desc": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the nex",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "desc": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
       },
       {
-        "date": "28 Ara",
+        "date": "29 Ara",
         "source": "The Verge",
-        "title": "The year AI broke our faith in the written world",
-        "desc": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountabil",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
       },
       {
-        "date": "28 Ara",
+        "date": "29 Ara",
         "source": "The Verge",
-        "title": "The AI race to where?",
-        "desc": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
       },
       {
-        "date": "28 Ara",
+        "date": "29 Ara",
         "source": "MIT Tech Review",
-        "title": "This invisible light could make indoor air safer",
-        "desc": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o",
-        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "desc": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
       },
       {
-        "date": "27 Ara",
-        "source": "Product Hunt",
-        "title": "Claude Cross-Project Messaging",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/claude"
+        "date": "29 Ara",
+        "source": "MIT Tech Review",
+        "title": "Four predictions for cybersecurity in 2027",
+        "desc": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week ",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
       },
       {
-        "date": "27 Ara",
-        "source": "Simon Willison",
-        "title": "Endings and Beginnings",
-        "desc": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to c",
-        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        "date": "29 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "What about Bob? The coding agent with governance baked in",
+        "desc": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+        "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"
       }
     ],
     "kod": [
+      {
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "Step Code",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/step-3-5-flash"
+      },
       {
         "date": "28 Ara",
         "source": "GitHub Blog",
@@ -95,64 +102,57 @@
         "title": "T3 Code v0.1.18",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/t3-code"
-      },
-      {
-        "date": "25 Ara",
-        "source": "The Verge",
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
       }
     ],
     "arac": [
       {
-        "date": "28 Ara",
-        "source": "MIT Tech Review",
-        "title": "What’s next in space for 2027",
-        "desc": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa",
-        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "Trinkets",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/trinkets"
+      },
+      {
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "Andromedus",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/andromedus"
+      },
+      {
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "Nuko",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/nuko"
       },
       {
         "date": "28 Ara",
         "source": "Product Hunt",
-        "title": "Willow Notetaker for iOS",
+        "title": "Rimlet",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/willow-voice"
+        "url": "https://www.producthunt.com/products/rimlet"
       },
       {
         "date": "28 Ara",
         "source": "Product Hunt",
-        "title": "ZigZag",
+        "title": "Stint Browser",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+        "url": "https://www.producthunt.com/products/stint"
       },
       {
-        "date": "27 Ara",
+        "date": "28 Ara",
         "source": "Product Hunt",
-        "title": "Grind",
+        "title": "Geulsoe",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/grind-4"
+        "url": "https://www.producthunt.com/products/geulsoe"
       },
       {
-        "date": "27 Ara",
+        "date": "28 Ara",
         "source": "Product Hunt",
-        "title": "visiongrep",
+        "title": "SwapCap",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/visiongrep"
-      },
-      {
-        "date": "27 Ara",
-        "source": "Product Hunt",
-        "title": "Tower of HN",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/tower-of-hn"
-      },
-      {
-        "date": "27 Ara",
-        "source": "Product Hunt",
-        "title": "Blood Browser",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/blood-browser"
+        "url": "https://www.producthunt.com/products/swapcap"
       }
     ]
   }
