@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-28T14:56:42.530Z",
-  "generated_at_tr": "28 Ara 2026",
+  "generated_at": "2026-12-29T01:18:57.847Z",
+  "generated_at_tr": "29 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "28 Ara",
+        "source": "The Verge",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
       {
         "date": "28 Ara",
         "source": "The Verge",
@@ -44,16 +51,23 @@
         "title": "Endings and Beginnings",
         "desc": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to c",
         "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Sholto Douglas, Anthropic",
-        "desc": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the s",
-        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
       }
     ],
     "kod": [
+      {
+        "date": "28 Ara",
+        "source": "GitHub Blog",
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "desc": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-archite",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      },
+      {
+        "date": "28 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+        "desc": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+        "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
+      },
       {
         "date": "27 Ara",
         "source": "Simon Willison",
@@ -88,20 +102,6 @@
         "title": "Jensen Huang and the dark side of the founder myth",
         "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-      },
-      {
-        "date": "24 Ara",
-        "source": "Simon Willison",
-        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Ale",
-        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
-      },
-      {
-        "date": "23 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette Edit (Datasette Advent Day 23)",
-        "desc": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a n",
-        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
       }
     ],
     "arac": [
