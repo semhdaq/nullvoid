@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-30T13:15:57.663Z",
+  "generated_at": "2026-12-30T23:00:59.287Z",
   "generated_at_tr": "30 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "30 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Building shared coding guidelines for AI (and people too)",
+        "desc": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+        "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"
+      },
+      {
+        "date": "30 Ara",
+        "source": "The Verge",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "desc": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
       {
         "date": "30 Ara",
         "source": "The Verge",
@@ -37,23 +51,16 @@
         "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
         "desc": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
         "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Product Hunt",
-        "title": "AI USB Hub",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ai-usb-hub"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Simon Willison",
-        "title": "Jarvis",
-        "desc": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p",
-        "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
       }
     ],
     "kod": [
+      {
+        "date": "30 Ara",
+        "source": "GitHub Blog",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "desc": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      },
       {
         "date": "30 Ara",
         "source": "Simon Willison",
@@ -95,13 +102,6 @@
         "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
         "desc": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-archite",
         "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
-        "desc": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
-        "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
       }
     ],
     "arac": [
