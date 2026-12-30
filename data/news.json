@@ -1,65 +1,86 @@
 {
-  "generated_at": "2026-12-30T03:53:38.275Z",
+  "generated_at": "2026-12-30T13:15:57.663Z",
   "generated_at_tr": "30 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "30 Ara",
+        "source": "The Verge",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "desc": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The ch",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      },
+      {
+        "date": "30 Ara",
+        "source": "The Verge",
+        "title": "The year AI hacked it all",
+        "desc": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      },
+      {
+        "date": "30 Ara",
+        "source": "MIT Tech Review",
+        "title": "Job titles of the future: Neural implant trainer",
+        "desc": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+        "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+      },
+      {
+        "date": "30 Ara",
+        "source": "MIT Tech Review",
+        "title": "Here are the climate highs and lows of 2026",
+        "desc": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
+        "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+      },
+      {
+        "date": "30 Ara",
+        "source": "MIT Tech Review",
+        "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+        "desc": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
+        "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+      },
+      {
+        "date": "30 Ara",
+        "source": "Product Hunt",
+        "title": "AI USB Hub",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/ai-usb-hub"
+      },
       {
         "date": "30 Ara",
         "source": "Simon Willison",
         "title": "Jarvis",
         "desc": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p",
         "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "The Verge",
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "desc": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startu",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-      },
-      {
-        "date": "29 Ara",
-        "source": "GitHub Blog",
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "desc": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypo",
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "The results of the 2026 Developer Survey are here!",
-        "desc": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.",
-        "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "The Verge",
-        "title": "PlayStation has been training AI on your personal data for months",
-        "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-      },
-      {
-        "date": "29 Ara",
-        "source": "The Verge",
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "desc": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not ",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-      },
-      {
-        "date": "29 Ara",
-        "source": "The Verge",
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountabil",
-        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
       }
     ],
     "kod": [
       {
         "date": "30 Ara",
         "source": "Simon Willison",
+        "title": "Quoting Helen Toner",
+        "desc": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound lik",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      },
+      {
+        "date": "30 Ara",
+        "source": "Simon Willison",
         "title": "Quoting Amos Wenger",
         "desc": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Y",
         "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+      },
+      {
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "Ideogram Canvas",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/ideogram"
+      },
+      {
+        "date": "29 Ara",
+        "source": "Product Hunt",
+        "title": "GitHub Copilot Automations for JetBrains",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/github-copilot"
       },
       {
         "date": "29 Ara",
@@ -81,78 +102,57 @@
         "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
         "desc": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
         "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
-      },
-      {
-        "date": "27 Ara",
-        "source": "Simon Willison",
-        "title": "Publishing Git repos with a static site generator",
-        "desc": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">t",
-        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
-      },
-      {
-        "date": "27 Ara",
-        "source": "Simon Willison",
-        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-        "desc": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a",
-        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "Reverse API Engineer",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/reverse-api-engineer"
       }
     ],
     "arac": [
       {
-        "date": "29 Ara",
-        "source": "Simon Willison",
-        "title": "Datasette video advent calendar retrospective",
-        "desc": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I re",
-        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        "date": "30 Ara",
+        "source": "The Verge",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "desc": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      },
+      {
+        "date": "30 Ara",
+        "source": "Product Hunt",
+        "title": "Outpost",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/outpost-7"
+      },
+      {
+        "date": "30 Ara",
+        "source": "Product Hunt",
+        "title": "CPM-o Desktop",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/minicpm-4-0"
+      },
+      {
+        "date": "30 Ara",
+        "source": "Product Hunt",
+        "title": "Wislet",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/wislet"
       },
       {
         "date": "29 Ara",
         "source": "Product Hunt",
-        "title": "Trinkets",
+        "title": "workflou",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/trinkets"
+        "url": "https://www.producthunt.com/products/workflou"
       },
       {
         "date": "29 Ara",
         "source": "Product Hunt",
-        "title": "Andromedus",
+        "title": "Tesser",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/andromedus"
+        "url": "https://www.producthunt.com/products/tesser-2"
       },
       {
         "date": "29 Ara",
         "source": "Product Hunt",
-        "title": "Nuko",
+        "title": "Bloodmotion",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/nuko"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Product Hunt",
-        "title": "Rimlet",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/rimlet"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Product Hunt",
-        "title": "Stint Browser",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/stint"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Product Hunt",
-        "title": "Geulsoe",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/geulsoe"
+        "url": "https://www.producthunt.com/products/bloodmotion"
       }
     ]
   }
