@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-29T22:53:58.833Z",
-  "generated_at_tr": "29 Ara 2026",
+  "generated_at": "2026-12-30T03:53:38.275Z",
+  "generated_at_tr": "30 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "30 Ara",
+        "source": "Simon Willison",
+        "title": "Jarvis",
+        "desc": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+      },
+      {
+        "date": "29 Ara",
+        "source": "The Verge",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "desc": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startu",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      },
       {
         "date": "29 Ara",
         "source": "GitHub Blog",
@@ -37,23 +51,16 @@
         "title": "A guide to Congress’ big plans for Big Tech",
         "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountabil",
         "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-      },
-      {
-        "date": "29 Ara",
-        "source": "The Verge",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-      },
-      {
-        "date": "29 Ara",
-        "source": "MIT Tech Review",
-        "title": "How will we know when we’ve found life beyond Earth?",
-        "desc": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
-        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
       }
     ],
     "kod": [
+      {
+        "date": "30 Ara",
+        "source": "Simon Willison",
+        "title": "Quoting Amos Wenger",
+        "desc": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Y",
+        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+      },
       {
         "date": "29 Ara",
         "source": "Product Hunt",
@@ -95,13 +102,6 @@
         "title": "Reverse API Engineer",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/reverse-api-engineer"
-      },
-      {
-        "date": "26 Ara",
-        "source": "Product Hunt",
-        "title": "T3 Code v0.1.18",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/t3-code"
       }
     ],
     "arac": [
