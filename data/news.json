@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-31T13:33:58.469Z",
+  "generated_at": "2026-12-31T22:53:39.640Z",
   "generated_at_tr": "31 Ara 2026",
   "categories": {
     "ai": [
+      {
+        "date": "31 Ara",
+        "source": "Stack Overflow Blog",
+        "title": "Why demand for code is infinite: How AI creates more developer jobs",
+        "desc": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+        "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/"
+      },
       {
         "date": "31 Ara",
         "source": "The Verge",
@@ -44,13 +51,6 @@
         "title": "The year AI hacked it all",
         "desc": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
-      },
-      {
-        "date": "30 Ara",
-        "source": "MIT Tech Review",
-        "title": "Job titles of the future: Neural implant trainer",
-        "desc": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
-        "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
       }
     ],
     "kod": [
@@ -128,6 +128,13 @@
       },
       {
         "date": "30 Ara",
+        "source": "Product Hunt",
+        "title": "Stem Fission by Meta",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/meta"
+      },
+      {
+        "date": "30 Ara",
         "source": "The Verge",
         "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
         "desc": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
@@ -146,13 +153,6 @@
         "title": "CPM-o Desktop",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/minicpm-4-0"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Product Hunt",
-        "title": "Wislet",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/wislet"
       }
     ]
   }
