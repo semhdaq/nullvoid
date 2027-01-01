@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T22:53:39.640Z",
-  "generated_at_tr": "31 Ara 2026",
+  "generated_at": "2027-01-01T04:16:30.349Z",
+  "generated_at_tr": "1 Oca 2027",
   "categories": {
     "ai": [
       {
@@ -55,6 +55,20 @@
     ],
     "kod": [
       {
+        "date": "31 Ara",
+        "source": "Simon Willison",
+        "title": "unkernel",
+        "desc": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p>\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Po",
+        "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+      },
+      {
+        "date": "31 Ara",
+        "source": "Simon Willison",
+        "title": "Grok 5 and River-1-Base",
+        "desc": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p>\r\n<p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI",
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      },
+      {
         "date": "30 Ara",
         "source": "GitHub Blog",
         "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -88,23 +102,16 @@
         "title": "GitHub Copilot Automations for JetBrains",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/github-copilot"
-      },
-      {
-        "date": "28 Ara",
-        "source": "GitHub Blog",
-        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "desc": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-archite",
-        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
-      },
-      {
-        "date": "28 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
-        "desc": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
-        "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
       }
     ],
     "arac": [
+      {
+        "date": "1 Oca",
+        "source": "Simon Willison",
+        "title": "Quoting Ben Collins",
+        "desc": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything",
+        "url": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+      },
       {
         "date": "31 Ara",
         "source": "Product Hunt",
@@ -146,13 +153,6 @@
         "title": "Outpost",
         "desc": "Discussion\n            |\n            Link",
         "url": "https://www.producthunt.com/products/outpost-7"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Product Hunt",
-        "title": "CPM-o Desktop",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/minicpm-4-0"
       }
     ]
   }
