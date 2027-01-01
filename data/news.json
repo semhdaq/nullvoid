@@ -1,8 +1,36 @@
 {
-  "generated_at": "2027-01-01T04:16:30.349Z",
+  "generated_at": "2027-01-01T22:57:16.999Z",
   "generated_at_tr": "1 Oca 2027",
   "categories": {
     "ai": [
+      {
+        "date": "1 Oca",
+        "source": "The Verge",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "desc": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      {
+        "date": "1 Oca",
+        "source": "The Verge",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "desc": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
+      {
+        "date": "1 Oca",
+        "source": "The Verge",
+        "title": "Meet the new tech laws of 2027",
+        "desc": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic ",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      },
+      {
+        "date": "1 Oca",
+        "source": "MIT Tech Review",
+        "title": "Until breathing feels good",
+        "desc": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+      },
       {
         "date": "31 Ara",
         "source": "Stack Overflow Blog",
@@ -23,37 +51,23 @@
         "title": "How Copenhagen charts a path forward for clean shipping",
         "desc": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s la",
         "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Stack Overflow Blog",
-        "title": "Building shared coding guidelines for AI (and people too)",
-        "desc": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
-        "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"
-      },
-      {
-        "date": "30 Ara",
-        "source": "The Verge",
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "desc": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-      },
-      {
-        "date": "30 Ara",
-        "source": "The Verge",
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "desc": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The ch",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-      },
-      {
-        "date": "30 Ara",
-        "source": "The Verge",
-        "title": "The year AI hacked it all",
-        "desc": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
       }
     ],
     "kod": [
+      {
+        "date": "1 Oca",
+        "source": "Stack Overflow Blog",
+        "title": "No Dumb Questions: What is an MCP server and why do I care?",
+        "desc": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben ",
+        "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/"
+      },
+      {
+        "date": "1 Oca",
+        "source": "Stack Overflow Blog",
+        "title": "Engineering coffee orders over GraphQL",
+        "desc": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+        "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"
+      },
       {
         "date": "31 Ara",
         "source": "Simon Willison",
@@ -88,23 +102,16 @@
         "title": "Quoting Amos Wenger",
         "desc": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Y",
         "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
-      },
-      {
-        "date": "29 Ara",
-        "source": "Product Hunt",
-        "title": "Ideogram Canvas",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ideogram"
-      },
-      {
-        "date": "29 Ara",
-        "source": "Product Hunt",
-        "title": "GitHub Copilot Automations for JetBrains",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/github-copilot"
       }
     ],
     "arac": [
+      {
+        "date": "1 Oca",
+        "source": "Product Hunt",
+        "title": "DevRevenue",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/devrevenue"
+      },
       {
         "date": "1 Oca",
         "source": "Simon Willison",
@@ -115,44 +122,37 @@
       {
         "date": "31 Ara",
         "source": "Product Hunt",
-        "title": "Unsloth Creative Studio",
+        "title": "ZipTwig",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/unsloth"
+        "url": "https://www.producthunt.com/products/ziptwig"
       },
       {
-        "date": "30 Ara",
+        "date": "31 Ara",
         "source": "Product Hunt",
-        "title": "0security",
+        "title": "DoTell",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/0security"
+        "url": "https://www.producthunt.com/products/dotell"
       },
       {
-        "date": "30 Ara",
+        "date": "31 Ara",
         "source": "Product Hunt",
-        "title": "blood-dav",
+        "title": "VM Bridge",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/blood-dav"
+        "url": "https://www.producthunt.com/products/vm-bridge"
       },
       {
-        "date": "30 Ara",
+        "date": "31 Ara",
         "source": "Product Hunt",
-        "title": "Stem Fission by Meta",
+        "title": "Hum",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/meta"
+        "url": "https://www.producthunt.com/products/hum-9"
       },
       {
-        "date": "30 Ara",
-        "source": "The Verge",
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "desc": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
-        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
-      },
-      {
-        "date": "30 Ara",
+        "date": "31 Ara",
         "source": "Product Hunt",
-        "title": "Outpost",
+        "title": "Xiaomi-Robotics-2",
         "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/outpost-7"
+        "url": "https://www.producthunt.com/products/xiaomi"
       }
     ]
   }
