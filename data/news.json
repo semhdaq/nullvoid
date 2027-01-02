@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:50:40.320Z",
+  "generated_at": "2027-01-02T12:42:40.959Z",
   "generated_at_tr": "2 Oca 2027",
   "categories": {
     "ai": [
@@ -55,6 +55,13 @@
     ],
     "kod": [
       {
+        "date": "2 Oca",
+        "source": "Simon Willison",
+        "title": "No more trivial problems",
+        "desc": "<p>I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.</p>\n<p>Sadly that joke doesn't work so well any more, bec",
+        "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+      },
+      {
         "date": "1 Oca",
         "source": "Stack Overflow Blog",
         "title": "No Dumb Questions: What is an MCP server and why do I care?",
@@ -95,16 +102,44 @@
         "title": "Quoting Helen Toner",
         "desc": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound lik",
         "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
-      },
-      {
-        "date": "30 Ara",
-        "source": "Simon Willison",
-        "title": "Quoting Amos Wenger",
-        "desc": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Y",
-        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
       }
     ],
     "arac": [
+      {
+        "date": "2 Oca",
+        "source": "Product Hunt",
+        "title": "iClare Mail",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/iclare-mail"
+      },
+      {
+        "date": "1 Oca",
+        "source": "Product Hunt",
+        "title": "Fluid",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/fluid-8"
+      },
+      {
+        "date": "1 Oca",
+        "source": "Product Hunt",
+        "title": "Lusor",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/lusor"
+      },
+      {
+        "date": "1 Oca",
+        "source": "Product Hunt",
+        "title": "Timbrel",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/timbrel"
+      },
+      {
+        "date": "1 Oca",
+        "source": "Product Hunt",
+        "title": "TypeKite",
+        "desc": "Discussion\n            |\n            Link",
+        "url": "https://www.producthunt.com/products/typekite"
+      },
       {
         "date": "1 Oca",
         "source": "Product Hunt",
@@ -118,41 +153,6 @@
         "title": "Quoting Ben Collins",
         "desc": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything",
         "url": "https://simonwillison.net/2027/Jan/1/ben-collins/"
-      },
-      {
-        "date": "31 Ara",
-        "source": "Product Hunt",
-        "title": "ZipTwig",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/ziptwig"
-      },
-      {
-        "date": "31 Ara",
-        "source": "Product Hunt",
-        "title": "DoTell",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/dotell"
-      },
-      {
-        "date": "31 Ara",
-        "source": "Product Hunt",
-        "title": "VM Bridge",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/vm-bridge"
-      },
-      {
-        "date": "31 Ara",
-        "source": "Product Hunt",
-        "title": "Hum",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/hum-9"
-      },
-      {
-        "date": "31 Ara",
-        "source": "Product Hunt",
-        "title": "Xiaomi-Robotics-2",
-        "desc": "Discussion\n            |\n            Link",
-        "url": "https://www.producthunt.com/products/xiaomi"
       }
     ]
   }
