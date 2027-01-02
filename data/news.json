@@ -1,8 +1,15 @@
 {
-  "generated_at": "2027-01-01T22:57:16.999Z",
-  "generated_at_tr": "1 Oca 2027",
+  "generated_at": "2027-01-02T03:50:40.320Z",
+  "generated_at_tr": "2 Oca 2027",
   "categories": {
     "ai": [
+      {
+        "date": "1 Oca",
+        "source": "Simon Willison",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "desc": "<p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been tra",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+      },
       {
         "date": "1 Oca",
         "source": "The Verge",
@@ -44,13 +51,6 @@
         "title": "2026’s biggest power play",
         "desc": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne",
         "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-      },
-      {
-        "date": "31 Ara",
-        "source": "MIT Tech Review",
-        "title": "How Copenhagen charts a path forward for clean shipping",
-        "desc": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s la",
-        "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
       }
     ],
     "kod": [
